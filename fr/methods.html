@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HAERVIU ENGINE — Méthodes</title>
+<link rel="canonical" href="https://haerviuengine.com/fr/methods.html">
+<link rel="alternate" hreflang="en" href="https://haerviuengine.com/methods.html">
+<link rel="alternate" hreflang="fr" href="https://haerviuengine.com/fr/methods.html">
+<link rel="alternate" hreflang="x-default" href="https://haerviuengine.com/methods.html">
+
+<meta name="description"
+content="HAERVIU ENGINE — Méthodes de production, workflows et systèmes créatifs.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#05060a;
+    --panel:#0b0e15;
+    --panel2:#10141d;
+    --white:#f7f8fc;
+    --text:#e9ebf2;
+    --muted:#788195;
+    --line:rgba(255,255,255,.095);
+    --line2:rgba(255,255,255,.15);
+    --blue:#7383ff;
+    --green:#62f3a5;
+    --max:1440px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+
+    background:
+        radial-gradient(
+            circle at 75% -10%,
+            rgba(89,105,255,.18),
+            transparent 34%
+        ),
+        linear-gradient(
+            180deg,
+            #05060a,
+            #070914 50%,
+            #05060a
+        );
+
+    color:var(--text);
+    font-family:Inter,Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    opacity:.18;
+
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        );
+
+    background-size:80px 80px;
+
+    mask-image:linear-gradient(
+        to bottom,
+        black,
+        transparent 80%
+    );
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    height:84px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 5vw;
+
+    background:rgba(5,6,10,.94);
+
+    backdrop-filter:blur(24px);
+    -webkit-backdrop-filter:blur(24px);
+
+    border-bottom:1px solid var(--line);
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    position:relative;
+    z-index:1002;
+}
+
+.logo{
+    width:50px;
+    height:50px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #1a1e29,
+            #08090d
+        );
+
+    font-family:Georgia,serif;
+    font-size:27px;
+}
+
+.brand-name{
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:.34em;
+}
+
+.menu{
+    width:50px;
+    height:50px;
+
+    display:grid;
+    place-items:center;
+
+    border:1px solid var(--line2);
+    border-radius:16px;
+
+    background:rgba(255,255,255,.025);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:23px;
+
+    position:relative;
+    z-index:1002;
+}
+
+.nav-links{
+    position:fixed;
+
+    top:84px;
+    right:0;
+
+    width:min(420px,100%);
+    height:calc(100vh - 84px);
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    padding:52px 5vw;
+
+    gap:26px;
+
+    background:rgba(5,6,10,.98);
+
+    backdrop-filter:blur(24px);
+    -webkit-backdrop-filter:blur(24px);
+
+    border-left:1px solid var(--line);
+
+    transform:translateX(100%);
+
+    transition:transform .35s ease;
+
+    z-index:1001;
+}
+
+.nav-links.open{
+    transform:translateX(0);
+}
+
+.nav-links a{
+    color:#dfe2e9;
+
+    font-size:clamp(24px,4vw,40px);
+
+    font-weight:700;
+
+    letter-spacing:-.03em;
+
+    transition:.2s ease;
+}
+
+.nav-links a:hover{
+    color:white;
+    transform:translateX(8px);
+}
+
+
+/* =========================
+   GLOBAL
+========================= */
+
+.container{
+    width:min(calc(100% - 10vw),var(--max));
+    margin:auto;
+}
+
+.section{
+    padding:110px 0;
+}
+
+.label{
+    margin-bottom:20px;
+
+    color:#687185;
+
+    font-size:10px;
+    font-weight:800;
+
+    letter-spacing:.38em;
+
+    text-transform:uppercase;
+}
+
+h1{
+    max-width:1000px;
+
+    font-size:clamp(65px,10vw,145px);
+
+    line-height:.84;
+
+    letter-spacing:-.085em;
+
+    font-weight:900;
+}
+
+h1 span{
+    color:var(--blue);
+}
+
+.description{
+    max-width:680px;
+
+    margin-top:38px;
+
+    color:#aeb6c5;
+
+    font-size:18px;
+
+    line-height:1.75;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:720px;
+
+    display:flex;
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.hero::after{
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    right:-300px;
+    top:0;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(92,108,255,.18),
+            transparent 68%
+        );
+
+    pointer-events:none;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-status{
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:45px;
+
+    color:var(--green);
+
+    font-size:9px;
+    font-weight:800;
+
+    letter-spacing:.32em;
+}
+
+.dot{
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:var(--green);
+
+    box-shadow:
+        0 0 14px var(--green);
+}
+
+
+/* =========================
+   INTRO
+========================= */
+
+.intro{
+    display:grid;
+
+    grid-template-columns:.8fr 1.2fr;
+
+    gap:80px;
+
+    align-items:start;
+}
+
+.intro h2{
+    font-size:clamp(42px,5vw,70px);
+
+    line-height:.92;
+
+    letter-spacing:-.065em;
+}
+
+.intro-copy{
+    color:#858ea0;
+
+    font-size:15px;
+
+    line-height:1.85;
+}
+
+
+/* =========================
+   METHODS
+========================= */
+
+.methods-grid{
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+}
+
+.method{
+    position:relative;
+
+    min-height:390px;
+
+    padding:38px;
+
+    border:1px solid var(--line);
+
+    border-radius:30px;
+
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(90,106,255,.10),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #10141d,
+            #080a10
+        );
+
+    overflow:hidden;
+
+    transition:.35s ease;
+}
+
+.method:hover{
+    transform:translateY(-7px);
+
+    border-color:
+        rgba(255,255,255,.19);
+
+    box-shadow:
+        0 35px 80px rgba(0,0,0,.4);
+}
+
+.method-number{
+    color:#5d6679;
+
+    font-size:9px;
+    font-weight:800;
+
+    letter-spacing:.3em;
+}
+
+.method-icon{
+    width:58px;
+    height:58px;
+
+    margin:55px 0 28px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid rgba(115,131,255,.25);
+
+    border-radius:18px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(115,131,255,.16),
+            transparent 70%
+        );
+
+    color:#8997ff;
+
+    font-size:12px;
+    font-weight:900;
+}
+
+.method h3{
+    font-size:30px;
+
+    letter-spacing:-.045em;
+}
+
+.method p{
+    max-width:470px;
+
+    margin-top:15px;
+
+    color:#7f889a;
+
+    font-size:13px;
+
+    line-height:1.75;
+}
+
+.method-link{
+    position:absolute;
+
+    left:38px;
+    bottom:35px;
+
+    color:#aab3c4;
+
+    font-size:9px;
+    font-weight:800;
+
+    letter-spacing:.22em;
+
+    text-transform:uppercase;
+}
+
+.method-link:hover{
+    color:white;
+}
+
+
+/* =========================
+   SYSTEM
+========================= */
+
+.system{
+    padding:65px;
+
+    border:1px solid var(--line);
+
+    border-radius:34px;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(89,105,255,.12),
+            transparent 55%
+        ),
+        #080b12;
+}
+
+.system-head{
+    margin-bottom:50px;
+}
+
+.system-head h2{
+    font-size:clamp(44px,5vw,70px);
+
+    line-height:.92;
+
+    letter-spacing:-.065em;
+}
+
+.system-flow{
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:14px;
+
+    flex-wrap:wrap;
+}
+
+.node{
+    min-width:180px;
+
+    padding:24px;
+
+    border:1px solid rgba(255,255,255,.11);
+
+    border-radius:19px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #11151f,
+            #0b0e15
+        );
+}
+
+.node small{
+    display:block;
+
+    margin-bottom:9px;
+
+    color:#606a7d;
+
+    font-size:8px;
+    font-weight:800;
+
+    letter-spacing:.23em;
+}
+
+.node strong{
+    color:#f2f4f8;
+
+    font-size:14px;
+}
+
+.arrow{
+    color:#555f73;
+
+    font-size:20px;
+}
+
+
+/* =========================
+   METHOD DETAIL
+========================= */
+
+.detail{
+    display:grid;
+
+    grid-template-columns:.65fr 1.35fr;
+
+    gap:80px;
+
+    padding:70px;
+
+    border:1px solid var(--line);
+
+    border-radius:34px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0c1018,
+            #07090e
+        );
+}
+
+.detail-title h2{
+    font-size:clamp(44px,5vw,68px);
+
+    line-height:.9;
+
+    letter-spacing:-.065em;
+}
+
+.detail-copy{
+    color:#858e9f;
+
+    font-size:15px;
+
+    line-height:1.85;
+}
+
+.steps{
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:14px;
+
+    margin-top:35px;
+}
+
+.step{
+    padding:24px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    background:#10141d;
+}
+
+.step span{
+    display:block;
+
+    margin-bottom:13px;
+
+    color:#657086;
+
+    font-size:8px;
+    font-weight:800;
+
+    letter-spacing:.25em;
+}
+
+.step strong{
+    color:#edf0f5;
+
+    font-size:14px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:80px;
+
+    border-top:1px solid var(--line);
+}
+
+.footer{
+    width:min(calc(100% - 10vw),var(--max));
+
+    margin:auto;
+
+    padding:70px 0 40px;
+}
+
+.footer-name{
+    font-size:28px;
+
+    font-weight:900;
+
+    letter-spacing:-.05em;
+}
+
+.footer p{
+    margin-top:14px;
+
+    color:#687185;
+
+    font-size:12px;
+}
+
+.footer-bottom{
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:60px;
+
+    padding-top:24px;
+
+    border-top:1px solid var(--line);
+
+    color:#4f586a;
+
+    font-size:9px;
+    font-weight:700;
+
+    letter-spacing:.15em;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .intro,
+    .detail{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .methods-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        min-height:650px;
+    }
+}
+
+@media(max-width:700px){
+
+    header{
+        height:76px;
+        padding:0 20px;
+    }
+
+    .nav-links{
+        top:76px;
+        height:calc(100vh - 76px);
+        width:100%;
+        padding:45px 7vw;
+    }
+
+    .logo{
+        width:44px;
+        height:44px;
+        font-size:24px;
+    }
+
+    .menu{
+        width:44px;
+        height:44px;
+    }
+
+    .brand-name{
+        font-size:10px;
+        letter-spacing:.27em;
+    }
+
+    .container,
+    .footer{
+        width:calc(100% - 40px);
+    }
+
+    .section{
+        padding:75px 0;
+    }
+
+    .hero{
+        min-height:620px;
+    }
+
+    h1{
+        font-size:clamp(62px,19vw,100px);
+    }
+
+    .description{
+        font-size:16px;
+    }
+
+    .method{
+        min-height:350px;
+        padding:28px;
+        border-radius:25px;
+    }
+
+    .method-icon{
+        margin-top:42px;
+    }
+
+    .method-link{
+        left:28px;
+        bottom:27px;
+    }
+
+    .system,
+    .detail{
+        padding:30px 22px;
+        border-radius:25px;
+    }
+
+    .system-flow{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .node{
+        min-width:0;
+    }
+
+    .arrow{
+        text-align:center;
+        transform:rotate(90deg);
+    }
+
+    .steps{
+        grid-template-columns:1fr;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        gap:12px;
+    }
+}
+
+</style>
+<style id="lang-switch-css">
+.lang-switch{display:flex;gap:4px;margin-left:auto;margin-right:14px;padding:4px;border:1px solid rgba(255,255,255,.12);border-radius:999px}
+.lang-switch a{padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#9da2b0}
+.lang-switch a:hover{color:#fff}
+.lang-switch a[aria-current]{background:#f5f5f7;color:#090a0e}
+</style>
+</head>
+
+<body>
+
+
+<header>
+
+<a href="index.html" class="brand">
+
+    <div class="logo">H</div>
+
+    <div class="brand-name">
+        HAERVIU ENGINE
+    </div>
+
+</a>
+
+<nav class="lang-switch" aria-label="Langue"><a href="../methods.html" lang="en" hreflang="en">EN</a><a href="methods.html" lang="fr" aria-current="true">FR</a></nav>
+<button
+    class="menu"
+    aria-label="Ouvrir la navigation"
+    aria-expanded="false"
+>
+    ☰
+</button>
+
+<nav class="nav-links">
+    <a href="index.html">Accueil</a>
+    <a href="h707.html">H707</a>
+    <a href="music.html">Musique</a>
+    <a href="studio.html">Studio</a>
+    <a href="methods.html">Méthodes</a>
+    <a href="support.html">Support</a>
+</nav>
+
+</header>
+
+
+<main>
+
+
+<section class="hero">
+
+<div class="container hero-content">
+
+    <div class="label">
+        HAERVIU ENGINE / MÉTHODES
+    </div>
+
+    <h1>
+        Les<br>
+        <span>méthodes.</span>
+    </h1>
+
+    <p class="description">
+        Transformer le studio en un système créatif reproductible. Les méthodes HAERVIU ENGINE servent à transformer idées, machines, rythme et son en productions complètes.
+    </p>
+
+    <div class="hero-status">
+
+        <span class="dot"></span>
+
+        SYSTÈME DE MÉTHODES / EN DÉVELOPPEMENT
+
+    </div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="container">
+
+<div class="intro">
+
+<div>
+
+    <div class="label">
+        01 / PHILOSOPHIE
+    </div>
+
+    <h2>
+        Pas seulement<br>
+        du matériel.
+    </h2>
+
+</div>
+
+<div class="intro-copy">
+
+    HAERVIU ENGINE repose sur un principe simple : le matériel devient puissant quand chaque machine a un rôle clair dans un processus créatif complet.
+
+    <br><br>
+
+    Le but n'est pas de collectionner les machines. Le but est de savoir quoi en faire, quand s'en servir et comment les relier.
+
+    <br><br>
+
+    Ces méthodes transformeront peu à peu de vraies façons de travailler en studio en systèmes reproductibles.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="container">
+
+<div class="label">
+    02 / BIBLIOTHÈQUE DE MÉTHODES
+</div>
+
+<div class="methods-grid">
+
+
+<article class="method">
+
+    <div class="method-number">
+        MÉTHODE 01
+    </div>
+
+    <div class="method-icon">
+        RYTHME
+    </div>
+
+    <h3>
+        Construire le groove
+    </h3>
+
+    <p>
+        Créer une base rythmique solide avec boîtes à rythmes, patterns, variations, vélocité et groove.
+    </p>
+
+    <a class="method-link" href="#rhythm">
+        Voir la méthode →
+    </a>
+
+</article>
+
+
+<article class="method">
+
+    <div class="method-number">
+        MÉTHODE 02
+    </div>
+
+    <div class="method-icon">
+        BASSE
+    </div>
+
+    <h3>
+        Poser les fondations
+    </h3>
+
+    <p>
+        Associer rythme et basse pour donner au morceau du mouvement, du poids et une identité sans devenir répétitif.
+    </p>
+
+    <a class="method-link" href="#production">
+        Voir la méthode →
+    </a>
+
+</article>
+
+
+<article class="method">
+
+    <div class="method-number">
+        MÉTHODE 03
+    </div>
+
+    <div class="method-icon">
+        ARRANGER
+    </div>
+
+    <h3>
+        Sortir de la boucle
+    </h3>
+
+    <p>
+        Transformer une boucle en vrai arrangement grâce à des changements maîtrisés, des transitions, des breaks et des variations d'énergie.
+    </p>
+
+    <a class="method-link" href="#arrangement">
+        Voir la méthode →
+    </a>
+
+</article>
+
+
+<article class="method">
+
+    <div class="method-number">
+        MÉTHODE 04
+    </div>
+
+    <div class="method-icon">
+        MIX
+    </div>
+
+    <h3>
+        Jouer le mix
+    </h3>
+
+    <p>
+        Utiliser la table de mixage matérielle et le DAW comme un seul environnement pour le routage, l'équilibre, la performance et l'enregistrement.
+    </p>
+
+    <a class="method-link" href="#mix">
+        Voir la méthode →
+    </a>
+
+</article>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="rhythm">
+
+<div class="container">
+
+<div class="detail">
+
+<div class="detail-title">
+
+    <div class="label">
+        MÉTHODE 01
+    </div>
+
+    <h2>
+        Construire<br>
+        le groove.
+    </h2>
+
+</div>
+
+<div class="detail-copy">
+
+    Le premier objectif n'est pas de faire un morceau complet.
+
+    <br><br>
+
+    L'objectif est de créer un groove assez solide pour rendre possible le reste de la production.
+
+    <div class="steps">
+
+        <div class="step">
+            <span>ÉTAPE 01</span>
+            <strong>La base du kick</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 02</span>
+            <strong>Caisse claire / clap</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 03</span>
+            <strong>Mouvement des charlestons</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 04</span>
+            <strong>Percussions</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 05</span>
+            <strong>Vélocité</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 06</span>
+            <strong>Variation</strong>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="production">
+
+<div class="container">
+
+<div class="detail">
+
+<div class="detail-title">
+
+    <div class="label">
+        MÉTHODE 02
+    </div>
+
+    <h2>
+        Construire<br>
+        les fondations.
+    </h2>
+
+</div>
+
+<div class="detail-copy">
+
+    Le rythme et la basse deviennent la base physique du morceau.
+
+    <br><br>
+
+    Le but est le mouvement et l'interaction, pas simplement l'ajout d'un son de plus.
+
+    <div class="steps">
+
+        <div class="step">
+            <span>ÉTAPE 01</span>
+            <strong>Choisir le caractère de la basse</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 02</span>
+            <strong>Caler le groove</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 03</span>
+            <strong>Créer du mouvement</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 04</span>
+            <strong>Laisser de l'espace</strong>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="arrangement">
+
+<div class="container">
+
+<div class="detail">
+
+<div class="detail-title">
+
+    <div class="label">
+        MÉTHODE 03
+    </div>
+
+    <h2>
+        Sortir<br>
+        de la boucle.
+    </h2>
+
+</div>
+
+<div class="detail-copy">
+
+    Une production doit évoluer.
+
+    <br><br>
+
+    Au lieu de recopier une boucle du début à la fin, l'arrangement introduit des changements maîtrisés qui créent progression et attente.
+
+    <div class="steps">
+
+        <div class="step">
+            <span>ÉTAPE 01</span>
+            <strong>Intro</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 02</span>
+            <strong>Construire</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 03</span>
+            <strong>Partie principale</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 04</span>
+            <strong>Break</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 05</span>
+            <strong>Retour</strong>
+        </div>
+
+        <div class="step">
+            <span>ÉTAPE 06</span>
+            <strong>Outro</strong>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="mix">
+
+<div class="container">
+
+<div class="detail">
+
+<div class="detail-title">
+
+    <div class="label">
+        MÉTHODE 04
+    </div>
+
+    <h2>
+        Jouer<br>
+        le mix.
+    </h2>
+
+</div>
+
+<div class="detail-copy">
+
+    La table de mixage n'est pas seulement l'étape finale.
+
+    <br><br>
+
+    Elle fait partie de la performance elle-même : niveaux, routage, effets, transitions et enregistrement font partie du processus créatif.
+
+    <div class="steps">
+
+        <div class="step">
+            <span>SOURCE</span>
+            <strong>Matériel</strong>
+        </div>
+
+        <div class="step">
+            <span>ROUTAGE</span>
+            <strong>MX-1</strong>
+        </div>
+
+        <div class="step">
+            <span>CONTRÔLE</span>
+            <strong>Performance</strong>
+        </div>
+
+        <div class="step">
+            <span>ENREGISTREMENT</span>
+            <strong>Cubase</strong>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="container">
+
+<div class="system">
+
+<div class="system-head">
+
+    <div class="label">
+        03 / LOGIQUE DU MOTEUR
+    </div>
+
+    <h2>
+        Un système.<br>
+        Plusieurs méthodes.
+    </h2>
+
+</div>
+
+<div class="system-flow">
+
+    <div class="node">
+        <small>IDÉE</small>
+        <strong>Concept</strong>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="node">
+        <small>RYTHME</small>
+        <strong>TR-8S</strong>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="node">
+        <small>PRODUCTION</small>
+        <strong>MC-707 / FORCE</strong>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="node">
+        <small>MIX</small>
+        <strong>MX-1</strong>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="node">
+        <small>ENREGISTREMENT</small>
+        <strong>CUBASE</strong>
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+</main>
+
+
+<footer>
+
+<div class="footer">
+
+    <div class="footer-name">
+        HAERVIU ENGINE
+    </div>
+
+    <p>
+        Des systèmes créatifs pour la production musicale.
+    </p>
+
+    <div class="footer-bottom">
+
+        <span>
+            MÉTHODES / SYSTÈME DE PRODUCTION
+        </span>
+
+        <span>
+            © 2026 HAERVIU
+        </span>
+
+    </div>
+
+</div>
+
+</footer>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const menuButton = document.querySelector(".menu");
+    const navLinks = document.querySelector(".nav-links");
+
+    if (menuButton && navLinks) {
+
+        menuButton.addEventListener("click", () => {
+
+            navLinks.classList.toggle("open");
+
+            const isOpen =
+                navLinks.classList.contains("open");
+
+            menuButton.textContent =
+                isOpen ? "✕" : "☰";
+
+            menuButton.setAttribute(
+                "aria-expanded",
+                isOpen ? "true" : "false"
+            );
+        });
+
+        navLinks.querySelectorAll("a").forEach((link) => {
+
+            link.addEventListener("click", () => {
+
+                navLinks.classList.remove("open");
+
+                menuButton.textContent = "☰";
+
+                menuButton.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            });
+
+        });
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
