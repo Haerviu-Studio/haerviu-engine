@@ -504,7 +504,7 @@ footer{
     background:rgba(11,13,20,.96); backdrop-filter:blur(18px);
     border-bottom:1px solid rgba(255,255,255,.08);
 }
-.product-name img{ height:30px; display:block; }
+.product-name img{ height:32px; display:block; }
 .product-tabs{ display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
 .product-tabs::-webkit-scrollbar{ display:none; }
 .product-tabs a{
@@ -558,7 +558,7 @@ footer{
 .milestone p{ max-width:680px; color:#8d93a3; font-size:14px; line-height:1.7; }
 
 .compare-wrap{ overflow-x:auto; border:1px solid var(--line); border-radius:22px; }
-.compare{ width:100%; border-collapse:collapse; min-width:620px; }
+.compare{ width:100%; border-collapse:collapse; min-width:820px; }
 .compare th, .compare td{
     text-align:left; padding:16px 20px; font-size:13.5px; line-height:1.55;
     border-bottom:1px solid rgba(255,255,255,.06); vertical-align:top;
