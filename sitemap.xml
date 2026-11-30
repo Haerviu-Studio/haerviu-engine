@@ -1,28 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
     <url>
         <loc>https://haerviuengine.com/</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
-
+    <url>
+        <loc>https://haerviuengine.com/h707.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://haerviuengine.com/h707-version.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://haerviuengine.com/h707-features.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://haerviuengine.com/h707-compare.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://haerviuengine.com/h707-learn.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://haerviuengine.com/music.html</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
     <url>
         <loc>https://haerviuengine.com/studio.html</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
-
-    <url>
-        <loc>https://haerviuengine.com/setup.html</loc>
-    </url>
-
     <url>
         <loc>https://haerviuengine.com/methods.html</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
-
     <url>
         <loc>https://haerviuengine.com/support.html</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
-
     <url>
         <loc>https://haerviuengine.com/privacy.html</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
-
 </urlset>
