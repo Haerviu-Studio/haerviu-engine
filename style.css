@@ -597,3 +597,7 @@ footer{
 @media(max-width:480px){
     .product-name{ display:none; }
 }
+
+/* H 707 launch video */
+.promo{margin:0 0 70px}
+.promo video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line);background:#05060a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
