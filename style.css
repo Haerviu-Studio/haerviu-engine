@@ -601,3 +601,6 @@ footer{
 /* H 707 launch video */
 .promo{margin:0 0 70px}
 .promo video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line);background:#05060a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+
+/* 2026-12-07: price and trademark notes (Buy page) */
+.fineprint{ color:#8d93a3; font-size:12.5px; line-height:1.6; margin-top:16px; }
