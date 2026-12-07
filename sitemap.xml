@@ -97,4 +97,25 @@
         <loc>https://haerviuengine.com/fr/privacy</loc>
         <lastmod>2026-11-28</lastmod>
     </url>
+
+  <url>
+    <loc>https://haerviuengine.com/h707-start</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://haerviuengine.com/fr/h707-start</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://haerviuengine.com/de/h707-start</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://haerviuengine.com/es/h707-start</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

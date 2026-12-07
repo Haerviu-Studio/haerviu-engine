@@ -586,6 +586,8 @@ footer{
 .lesson ol{ margin-top:16px; padding-left:20px; }
 .lesson li{ color:#8d93a3; font-size:13.5px; line-height:1.7; padding:3px 0; }
 .lesson li b{ color:#e6e8ee; }
+.guide .lesson{ grid-template-columns:1fr; max-width:860px; }
+.guide .lesson code{ color:#e6e8ee; font-size:13px; }
 
 @media(max-width:800px){
     .product-bar{ top:88px; padding:0 26px; gap:16px; height:56px; }
