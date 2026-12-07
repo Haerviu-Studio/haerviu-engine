@@ -586,7 +586,7 @@ footer{
 .lesson ol{ margin-top:16px; padding-left:20px; }
 .lesson li{ color:#8d93a3; font-size:13.5px; line-height:1.7; padding:3px 0; }
 .lesson li b{ color:#e6e8ee; }
-.guide .lesson{ grid-template-columns:1fr; max-width:860px; }
+.guide .lesson{ grid-template-columns:1fr; max-width:980px; }
 .guide .lesson code{ color:#e6e8ee; font-size:13px; }
 
 @media(max-width:800px){
@@ -606,3 +606,8 @@ footer{
 
 /* 2026-12-07: price and trademark notes (Buy page) */
 .fineprint{ color:#8d93a3; font-size:12.5px; line-height:1.6; margin-top:16px; }
+.guide-gallery{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; margin:26px 0 8px; }
+.guide-gallery .shot{ margin:0; }
+.guide-gallery img{ width:100%; height:auto; border-radius:10px; border:1px solid rgba(255,255,255,.08); }
+.guide-gallery figcaption{ color:#8d93a3; font-size:12.5px; line-height:1.5; margin-top:8px; }
+@media(max-width:800px){ .guide-gallery{ grid-template-columns:1fr; } }
