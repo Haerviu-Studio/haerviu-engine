@@ -70,8 +70,8 @@ Los nombres de los menús aparecen en francés, como en la app.</p>
 
 <nav class="lesson-toc">
 <a href="#install">01 — Instalación</a><a href="#licence">02 — Prueba y licencia</a>
-<a href="#sound">03 — Configurar el sonido</a><a href="#no-sound">04 — ¿Sin sonido?</a>
-<a href="#devices">05 — Dispositivos</a><a href="#help">06 — Ayuda</a>
+<a href="#sound">03 — Configurar el sonido</a><a href="#mc707">04 — MC-707</a><a href="#no-sound">05 — ¿Sin sonido?</a>
+<a href="#devices">06 — Dispositivos</a><a href="#help">07 — Ayuda</a>
 </nav>
 
 <section class="block guide">
@@ -115,8 +115,28 @@ si no, oirás el sonido dos veces, con un ligero retraso.</li>
 </ol>
 </div></article>
 
+<article class="lesson" id="mc707"><div class="lesson-text">
+<div class="card-number">04 / MC-707</div>
+<h3>Conectar tu Roland MC-707</h3>
+<p>La MC-707 no es obligatoria, pero con ella H&nbsp;707 se convierte en la gran pantalla de tu groovebox. Un solo cable USB lleva su audio y su MIDI.</p>
+<ol>
+<li><b>Conecta y enciende.</b> Conecta la MC-707 al Mac por USB (directamente o con un hub con alimentación) y enciéndela antes de abrir H&nbsp;707.</li>
+<li><b>Elige el proyecto.</b> Cuando H&nbsp;707 te pregunte con qué quieres trabajar, elige <b>PROJET MC-707</b>: aparecen las pistas T1 a T8 de la máquina.
+Puedes cambiarlo después con <b>Projet › Afficher les pistes MC-707</b>.</li>
+<li><b>Revisa la configuración.</b> <b>Studio › Configuration MC-707</b> reúne todo en una página: los puertos MIDI de la MC-707 (<i>MIDI IN</i> / <i>MIDI OUT</i>),
+los dispositivos de audio y la sincronización. Elige <b>MC-707</b> como <i>Input Device</i> para grabar la máquina: su mezcla, las pistas 1 a 8 y su entrada externa llegan por canales separados.</li>
+<li><b>Escucha.</b> Si la MC-707 solo está conectada por USB, activa el Studio Master (paso 03) para oírla por tu <i>Output Device</i>.
+Si sus salidas de audio ya van por cable a tu mesa o a tus altavoces, deja el Studio Master apagado.</li>
+<li><b>Sincronización.</b> En <b>Studio › Synchronisation</b>, activa el reloj MIDI hacia la MC-707 (y Start / Stop si Play en H&nbsp;707 debe arrancar la máquina).
+La página de configuración muestra <i>Clock OUT</i> y <i>START / STOP OUT</i>, y <b>TRANSPORT TEST</b> sirve para comprobarlo. Si la máquina no sigue, revisa el ajuste de sincronización en su menú SYSTEM.</li>
+<li><b>Escenas y clips.</b> <b>Studio › Télécommande scènes / clips MC-707…</b> lanza escenas y clips desde el ordenador.
+Su <i>Control Channel</i> debe coincidir con el Control Channel de la MC-707 (SYSTEM › MIDI; canal 16 de fábrica).</li>
+</ol>
+<p>Después, explora los Tones, lee y edita clips: mira las <a href="../h707-learn.html" class="inline-link">lecciones</a> (en inglés).</p>
+</div></article>
+
 <article class="lesson" id="no-sound"><div class="lesson-text">
-<div class="card-number">04 / ¿SIN SONIDO?</div>
+<div class="card-number">05 / ¿SIN SONIDO?</div>
 <h3>¿No oyes nada?</h3>
 <ol>
 <li>Revisa <i>Output Device</i> en <b>Studio › Système audio…</b>: ¿es el dispositivo donde están conectados tus altavoces o auriculares?</li>
@@ -128,7 +148,7 @@ si no, oirás el sonido dos veces, con un ligero retraso.</li>
 </div></article>
 
 <article class="lesson" id="devices"><div class="lesson-text">
-<div class="card-number">05 / DISPOSITIVOS</div>
+<div class="card-number">06 / DISPOSITIVOS</div>
 <h3>Con o sin hardware</h3>
 <p>H&nbsp;707 funciona por sí solo, con sus instrumentos y efectos integrados y tus plug-ins.
 También se comunica por MIDI con tus sintetizadores y grooveboxes: la Roland MC-707 y los FANTOM 6 / 7 / 8
@@ -136,7 +156,7 @@ tienen control dedicado, pero no son obligatorios. Para seguir: las <a href="../
 </div></article>
 
 <article class="lesson" id="help"><div class="lesson-text">
-<div class="card-number">06 / AYUDA</div>
+<div class="card-number">07 / AYUDA</div>
 <h3>¿Algo no funciona?</h3>
 <p>H&nbsp;707 escribe un archivo de registro aquí: <code>~/Library/Logs/H 707/h707.log</code><br>
 En el Finder: <b>Ir › Ir a la carpeta…</b>, pega la ruta. Adjunta este archivo cuando nos escribas desde la página

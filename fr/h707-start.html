@@ -70,8 +70,8 @@ avec n'importe quelle carte son. Les noms de menus sont écrits comme dans l'app
 
 <nav class="lesson-toc">
 <a href="#install">01 — Installation</a><a href="#licence">02 — Essai et licence</a>
-<a href="#sound">03 — Régler le son</a><a href="#no-sound">04 — Pas de son ?</a>
-<a href="#devices">05 — Appareils</a><a href="#help">06 — Aide</a>
+<a href="#sound">03 — Régler le son</a><a href="#mc707">04 — MC-707</a><a href="#no-sound">05 — Pas de son ?</a>
+<a href="#devices">06 — Appareils</a><a href="#help">07 — Aide</a>
 </nav>
 
 <section class="block guide">
@@ -115,8 +115,28 @@ sinon tu entends le son en double, légèrement décalé.</li>
 </ol>
 </div></article>
 
+<article class="lesson" id="mc707"><div class="lesson-text">
+<div class="card-number">04 / MC-707</div>
+<h3>Brancher ta Roland MC-707</h3>
+<p>La MC-707 n'est pas obligatoire, mais avec elle H&nbsp;707 devient le grand écran de ta groovebox. Un seul câble USB transporte son audio et son MIDI.</p>
+<ol>
+<li><b>Branche et allume.</b> Relie la MC-707 au Mac en USB (en direct, ou par un hub alimenté) et allume-la avant d'ouvrir H&nbsp;707.</li>
+<li><b>Choisis le projet.</b> Quand H&nbsp;707 te demande avec quoi tu veux travailler, choisis <b>PROJET MC-707</b> : les pistes T1 à T8 de la machine apparaissent.
+Tu peux changer plus tard avec <b>Projet › Afficher les pistes MC-707</b>.</li>
+<li><b>Vérifie la configuration.</b> <b>Studio › Configuration MC-707</b> regroupe tout sur une page : les ports MIDI de la MC-707 (<i>MIDI IN</i> / <i>MIDI OUT</i>),
+les périphériques audio et la synchro. Choisis <b>MC-707</b> comme <i>Input Device</i> pour enregistrer la machine : son mix, les pistes 1 à 8 et son entrée externe arrivent sur des canaux séparés.</li>
+<li><b>Écoute.</b> Si la MC-707 n'est reliée qu'en USB, allume le Studio Master (étape 03) pour l'entendre par ton <i>Output Device</i>.
+Si ses sorties audio vont déjà par câble à ta table ou tes enceintes, laisse le Studio Master éteint.</li>
+<li><b>Synchro.</b> Dans <b>Studio › Synchronisation</b>, active l'horloge MIDI vers la MC-707 (et Start / Stop si Play dans H&nbsp;707 doit lancer la machine).
+La page de configuration affiche <i>Clock OUT</i> et <i>START / STOP OUT</i>, et <b>TRANSPORT TEST</b> permet de vérifier. Si la machine ne suit pas, vérifie le réglage de synchro dans son menu SYSTEM.</li>
+<li><b>Scènes et clips.</b> <b>Studio › Télécommande scènes / clips MC-707…</b> lance les scènes et les clips depuis l'ordinateur.
+Son <i>Control Channel</i> doit être le même que le Control Channel de la MC-707 (SYSTEM › MIDI ; canal 16 en sortie d'usine).</li>
+</ol>
+<p>Ensuite, parcours les Tones, lis et modifie les clips : voir les <a href="h707-learn.html" class="inline-link">leçons</a>.</p>
+</div></article>
+
 <article class="lesson" id="no-sound"><div class="lesson-text">
-<div class="card-number">04 / PAS DE SON ?</div>
+<div class="card-number">05 / PAS DE SON ?</div>
 <h3>Tu n'entends rien ?</h3>
 <ol>
 <li>Vérifie <i>Output Device</i> dans <b>Studio › Système audio…</b> : c'est bien la carte où sont branchés tes enceintes ou ton casque ?</li>
@@ -128,7 +148,7 @@ sinon tu entends le son en double, légèrement décalé.</li>
 </div></article>
 
 <article class="lesson" id="devices"><div class="lesson-text">
-<div class="card-number">05 / APPAREILS</div>
+<div class="card-number">06 / APPAREILS</div>
 <h3>Avec ou sans matériel</h3>
 <p>H&nbsp;707 marche seul, avec ses instruments et effets intégrés et tes plug-ins.
 Il dialogue aussi en MIDI avec tes synthés et grooveboxes : la Roland MC-707 et les FANTOM 6 / 7 / 8
@@ -136,7 +156,7 @@ ont un contrôle dédié, mais ne sont pas obligatoires. Pour la suite : les <a 
 </div></article>
 
 <article class="lesson" id="help"><div class="lesson-text">
-<div class="card-number">06 / AIDE</div>
+<div class="card-number">07 / AIDE</div>
 <h3>Un souci ?</h3>
 <p>H&nbsp;707 écrit un journal ici : <code>~/Library/Logs/H 707/h707.log</code><br>
 Dans le Finder : <b>Aller › Aller au dossier…</b>, colle le chemin. Joins ce fichier quand tu nous écris depuis la page

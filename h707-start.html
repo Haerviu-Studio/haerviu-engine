@@ -70,8 +70,8 @@ with any audio interface. Menu names are shown in French, as they appear in the 
 
 <nav class="lesson-toc">
 <a href="#install">01 — Install</a><a href="#licence">02 — Trial and licence</a>
-<a href="#sound">03 — Set up sound</a><a href="#no-sound">04 — No sound?</a>
-<a href="#devices">05 — Devices</a><a href="#help">06 — Help</a>
+<a href="#sound">03 — Set up sound</a><a href="#mc707">04 — MC-707</a><a href="#no-sound">05 — No sound?</a>
+<a href="#devices">06 — Devices</a><a href="#help">07 — Help</a>
 </nav>
 
 <section class="block guide">
@@ -115,8 +115,28 @@ otherwise you hear the sound twice, slightly delayed.</li>
 </ol>
 </div></article>
 
+<article class="lesson" id="mc707"><div class="lesson-text">
+<div class="card-number">04 / MC-707</div>
+<h3>Connect your Roland MC-707</h3>
+<p>The MC-707 is optional, but with it H&nbsp;707 becomes the big screen of your groovebox. One USB cable carries its audio and its MIDI.</p>
+<ol>
+<li><b>Connect and switch on.</b> Connect the MC-707 to the Mac by USB (directly, or through a powered hub) and switch it on before opening H&nbsp;707.</li>
+<li><b>Choose the project.</b> When H&nbsp;707 asks what you want to work with, choose <b>PROJET MC-707</b>: the tracks T1 to T8 of the machine appear.
+You can change later with <b>Projet › Afficher les pistes MC-707</b>.</li>
+<li><b>Check the setup.</b> <b>Studio › Configuration MC-707</b> gathers everything on one page: the MC-707 MIDI ports (<i>MIDI IN</i> / <i>MIDI OUT</i>),
+the audio devices and the sync. Choose <b>MC-707</b> as <i>Input Device</i> to record the machine: its mix, tracks 1 to 8 and its external input arrive on separate channels.</li>
+<li><b>Listen.</b> If the MC-707 is connected by USB only, turn on the Studio Master (step 03) to hear it through your <i>Output Device</i>.
+If its audio outputs already go to your mixer or speakers by cable, leave the Studio Master off.</li>
+<li><b>Sync.</b> In <b>Studio › Synchronisation</b>, turn on the MIDI clock for the MC-707 (and Start / Stop if Play in H&nbsp;707 should start the machine).
+The setup page shows <i>Clock OUT</i> and <i>START / STOP OUT</i>, and <b>TRANSPORT TEST</b> checks it. If the machine does not follow, check the sync setting in its SYSTEM menu.</li>
+<li><b>Scenes and clips.</b> <b>Studio › Télécommande scènes / clips MC-707…</b> triggers scenes and clips from the computer.
+Its <i>Control Channel</i> must match the Control Channel of the MC-707 (SYSTEM › MIDI; channel 16 at the factory).</li>
+</ol>
+<p>Then browse the Tones, read and edit clips: see the <a href="h707-learn.html" class="inline-link">lessons</a>.</p>
+</div></article>
+
 <article class="lesson" id="no-sound"><div class="lesson-text">
-<div class="card-number">04 / NO SOUND?</div>
+<div class="card-number">05 / NO SOUND?</div>
 <h3>You hear nothing?</h3>
 <ol>
 <li>Check <i>Output Device</i> in <b>Studio › Système audio…</b>: is it the device your speakers or headphones are plugged into?</li>
@@ -128,7 +148,7 @@ otherwise you hear the sound twice, slightly delayed.</li>
 </div></article>
 
 <article class="lesson" id="devices"><div class="lesson-text">
-<div class="card-number">05 / DEVICES</div>
+<div class="card-number">06 / DEVICES</div>
 <h3>With or without hardware</h3>
 <p>H&nbsp;707 works on its own, with its built-in instruments and effects and your plug-ins.
 It also talks MIDI to your synths and grooveboxes: the Roland MC-707 and the FANTOM 6 / 7 / 8
@@ -136,7 +156,7 @@ get dedicated control, but they are not required. Next steps: the <a href="h707-
 </div></article>
 
 <article class="lesson" id="help"><div class="lesson-text">
-<div class="card-number">06 / HELP</div>
+<div class="card-number">07 / HELP</div>
 <h3>Something goes wrong?</h3>
 <p>H&nbsp;707 writes a log file here: <code>~/Library/Logs/H 707/h707.log</code><br>
 In the Finder: <b>Go › Go to Folder…</b>, paste the path. Attach this file when you write to us from the

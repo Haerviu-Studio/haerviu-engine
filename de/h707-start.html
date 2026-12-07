@@ -70,8 +70,8 @@ Die Menünamen stehen auf Französisch, so wie in der App.</p>
 
 <nav class="lesson-toc">
 <a href="#install">01 — Installation</a><a href="#licence">02 — Testversion und Lizenz</a>
-<a href="#sound">03 — Sound einrichten</a><a href="#no-sound">04 — Kein Sound?</a>
-<a href="#devices">05 — Geräte</a><a href="#help">06 — Hilfe</a>
+<a href="#sound">03 — Sound einrichten</a><a href="#mc707">04 — MC-707</a><a href="#no-sound">05 — Kein Sound?</a>
+<a href="#devices">06 — Geräte</a><a href="#help">07 — Hilfe</a>
 </nav>
 
 <section class="block guide">
@@ -115,8 +115,28 @@ sonst hörst du den Sound doppelt und leicht verzögert.</li>
 </ol>
 </div></article>
 
+<article class="lesson" id="mc707"><div class="lesson-text">
+<div class="card-number">04 / MC-707</div>
+<h3>Deine Roland MC-707 anschließen</h3>
+<p>Die MC-707 ist nicht nötig, aber mit ihr wird H&nbsp;707 zum großen Bildschirm deiner Groovebox. Ein einziges USB-Kabel überträgt Audio und MIDI.</p>
+<ol>
+<li><b>Anschließen und einschalten.</b> Verbinde die MC-707 per USB mit dem Mac (direkt oder über einen Hub mit Netzteil) und schalte sie ein, bevor du H&nbsp;707 öffnest.</li>
+<li><b>Projekt wählen.</b> Wenn H&nbsp;707 fragt, womit du arbeiten willst, wähle <b>PROJET MC-707</b>: Die Spuren T1 bis T8 der Maschine erscheinen.
+Später umstellen kannst du über <b>Projet › Afficher les pistes MC-707</b>.</li>
+<li><b>Einrichtung prüfen.</b> <b>Studio › Configuration MC-707</b> zeigt alles auf einer Seite: die MIDI-Ports der MC-707 (<i>MIDI IN</i> / <i>MIDI OUT</i>),
+die Audiogeräte und die Synchronisation. Wähle <b>MC-707</b> als <i>Input Device</i>, um die Maschine aufzunehmen: Mix, Spuren 1 bis 8 und der externe Eingang kommen auf getrennten Kanälen an.</li>
+<li><b>Abhören.</b> Ist die MC-707 nur per USB verbunden, schalte den Studio Master ein (Schritt 03), um sie über dein <i>Output Device</i> zu hören.
+Gehen ihre Audioausgänge schon per Kabel an dein Mischpult oder deine Lautsprecher, lass den Studio Master aus.</li>
+<li><b>Synchronisation.</b> Unter <b>Studio › Synchronisation</b> die MIDI-Clock zur MC-707 einschalten (und Start / Stop, wenn Play in H&nbsp;707 die Maschine starten soll).
+Die Einrichtungsseite zeigt <i>Clock OUT</i> und <i>START / STOP OUT</i>, mit <b>TRANSPORT TEST</b> kannst du es prüfen. Folgt die Maschine nicht, prüfe die Sync-Einstellung in ihrem SYSTEM-Menü.</li>
+<li><b>Szenen und Clips.</b> <b>Studio › Télécommande scènes / clips MC-707…</b> startet Szenen und Clips vom Computer aus.
+Ihr <i>Control Channel</i> muss mit dem Control Channel der MC-707 übereinstimmen (SYSTEM › MIDI; ab Werk Kanal 16).</li>
+</ol>
+<p>Danach Tones durchsuchen, Clips lesen und bearbeiten: siehe die <a href="../h707-learn.html" class="inline-link">Lektionen</a> (auf Englisch).</p>
+</div></article>
+
 <article class="lesson" id="no-sound"><div class="lesson-text">
-<div class="card-number">04 / KEIN SOUND?</div>
+<div class="card-number">05 / KEIN SOUND?</div>
 <h3>Du hörst nichts?</h3>
 <ol>
 <li>Prüfe <i>Output Device</i> unter <b>Studio › Système audio…</b>: Ist es das Gerät, an dem deine Lautsprecher oder dein Kopfhörer hängen?</li>
@@ -128,7 +148,7 @@ sonst hörst du den Sound doppelt und leicht verzögert.</li>
 </div></article>
 
 <article class="lesson" id="devices"><div class="lesson-text">
-<div class="card-number">05 / GERÄTE</div>
+<div class="card-number">06 / GERÄTE</div>
 <h3>Mit oder ohne Hardware</h3>
 <p>H&nbsp;707 funktioniert allein, mit eingebauten Instrumenten und Effekten und deinen Plug-ins.
 Es spricht außerdem MIDI mit deinen Synthesizern und Grooveboxen: Roland MC-707 und FANTOM 6 / 7 / 8
@@ -136,7 +156,7 @@ werden gezielt gesteuert, sind aber nicht nötig. Weiter geht es mit den <a href
 </div></article>
 
 <article class="lesson" id="help"><div class="lesson-text">
-<div class="card-number">06 / HILFE</div>
+<div class="card-number">07 / HILFE</div>
 <h3>Etwas klappt nicht?</h3>
 <p>H&nbsp;707 schreibt eine Protokolldatei hierhin: <code>~/Library/Logs/H 707/h707.log</code><br>
 Im Finder: <b>Gehe zu › Gehe zum Ordner…</b>, Pfad einfügen. Hänge diese Datei an, wenn du uns über die Seite
