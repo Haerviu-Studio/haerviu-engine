@@ -612,3 +612,68 @@ footer{
 .guide-gallery figcaption{ color:#8d93a3; font-size:12.5px; line-height:1.5; margin-top:8px; }
 @media(max-width:800px){ .guide-gallery{ grid-template-columns:1fr; } }
 .guide-single{ grid-template-columns:1fr; max-width:980px; }
+
+/* =========================================
+   H 707 LANDING (2026-12-11) — same look as the Meta ad:
+   neon cyan, "Start free. Pay once. Keep it forever.", two offer cards
+========================================= */
+:root{ --neon:#2ee6ff; --neon-deep:#0aa8d8; }
+.launch{ position:relative; padding:6px 0 46px; }
+.launch::before{
+    content:""; position:absolute; inset:-80px -10vw auto; height:520px; z-index:-1; pointer-events:none;
+    background:radial-gradient(60% 60% at 25% 35%, rgba(46,230,255,.16), transparent 70%),
+               radial-gradient(40% 50% at 85% 20%, rgba(120,80,255,.12), transparent 70%);
+}
+.launch-kicker{
+    display:inline-flex; align-items:center; gap:10px; padding:7px 14px;
+    border:1px solid rgba(46,230,255,.35); border-radius:999px; background:rgba(46,230,255,.06);
+    color:#bff6ff; font-size:11px; font-weight:800; letter-spacing:.22em;
+}
+.live-dot{ width:8px; height:8px; border-radius:50%; background:var(--neon); box-shadow:0 0 10px var(--neon); animation:pulse 1.8s ease-in-out infinite; }
+@keyframes pulse{ 50%{ opacity:.35; transform:scale(.8);} }
+.launch-title{ margin-top:24px; font-size:clamp(46px,7.4vw,96px); line-height:.92; }
+.neon{
+    background:linear-gradient(92deg,#7ff3ff 0%,var(--neon) 45%,#6aa8ff 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    filter:drop-shadow(0 0 22px rgba(46,230,255,.35));
+}
+.launch-lede{ max-width:640px; margin-top:24px; color:#b9bdc9; font-size:19px; line-height:1.55; }
+.launch-lede b{ color:#fff; }
+.launch-actions{ display:flex; gap:12px; margin-top:28px; flex-wrap:wrap; }
+.launch-actions .button{ min-height:54px; padding:0 28px; font-size:14px; }
+.neon-button{
+    background:linear-gradient(180deg,#5cefff,var(--neon-deep)); color:#031018; border-color:transparent;
+    box-shadow:0 0 0 1px rgba(46,230,255,.4), 0 10px 30px rgba(46,230,255,.28);
+}
+.neon-button:hover{ box-shadow:0 0 0 1px rgba(46,230,255,.6), 0 14px 40px rgba(46,230,255,.42); }
+.phone-note{ margin-top:16px; color:#9aa0ae; font-size:14px; line-height:1.5; max-width:560px; }
+.trust{ display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:18px; padding:0; list-style:none; color:#8e93a3; font-size:12.5px; font-weight:700; }
+.trust li::before{ content:"✓"; color:var(--neon); margin-right:7px; }
+
+.offer{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:10px 0 80px; }
+.offer-card{
+    display:flex; flex-direction:column; padding:26px; border:1px solid var(--line); border-radius:22px;
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+}
+.offer-card.best{ border-color:rgba(46,230,255,.55); background:linear-gradient(180deg,rgba(46,230,255,.10),rgba(46,230,255,.02)); box-shadow:0 20px 60px rgba(46,230,255,.10); }
+.offer-tag{ align-self:flex-start; padding:5px 11px; border-radius:999px; background:rgba(255,255,255,.08); color:#cfd3dc; font-size:11px; font-weight:800; letter-spacing:.08em; }
+.best .offer-tag{ background:var(--neon); color:#031018; }
+.offer-name{ margin-top:18px; color:#9aa0ae; font-size:14px; font-weight:700; }
+.offer-price{ margin-top:4px; font-size:44px; font-weight:900; letter-spacing:-.04em; }
+.best .offer-price{ color:#7ff3ff; }
+.offer-price small{ font-size:14px; font-weight:700; color:#8e93a3; letter-spacing:0; }
+.offer-card ul{ margin:16px 0 24px; padding:0; list-style:none; color:#b9bdc9; font-size:14.5px; line-height:1.9; flex:1; }
+.offer-card li::before{ content:"•"; color:var(--neon); margin-right:9px; }
+.offer-card .button{ width:100%; }
+.launch + .shot{ margin-top:0; margin-bottom:40px; }
+
+@media(max-width:700px){
+    .launch{ padding-top:0; }
+    .launch-title{ font-size:clamp(40px,12.5vw,60px); margin-top:18px; }
+    .launch-lede{ font-size:16.5px; margin-top:16px; }
+    .launch-actions{ flex-direction:column; align-items:stretch; margin-top:20px; }
+    .launch-actions .button{ width:100%; }
+    .offer{ grid-template-columns:1fr; }
+}
+@media(max-width:700px){ main:has(> .launch){ padding-top:26px; } }
+@media(max-width:700px){ .launch-kicker{ font-size:10px; letter-spacing:.14em; padding:6px 12px; } }
