@@ -688,3 +688,6 @@ footer{
 .tablets{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
 .tablets .shot img{ border-radius:18px; }
 @media(max-width:700px){ .ipad-feature ul{ grid-template-columns:1fr; } .tablets{ grid-template-columns:1fr; max-width:420px; margin:0 auto; gap:16px; } }
+.duo{ display:grid; grid-template-columns:2.4fr 1fr; gap:16px; align-items:end; }
+.duo img{ width:100%; display:block; border-radius:18px; border:1px solid rgba(255,255,255,.08); }
+.duo img + img{ border-radius:24px; }
