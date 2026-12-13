@@ -677,3 +677,9 @@ footer{
 }
 @media(max-width:700px){ main:has(> .launch){ padding-top:26px; } }
 @media(max-width:700px){ .launch-kicker{ font-size:10px; letter-spacing:.14em; padding:6px 12px; } }
+
+/* H707 iPhone page: portrait phone screenshots side by side */
+.phones{ display:flex; gap:22px; justify-content:center; align-items:flex-start; }
+.phones .shot{ flex:0 1 290px; min-width:0; }
+.phones .shot img{ border-radius:30px; }
+@media(max-width:700px){ .phones{ gap:12px; } .phones .shot img{ border-radius:20px; } }
