@@ -70,6 +70,15 @@
     <a class="button gumroad-button-site" href="https://haerviu.gumroad.com/l/h707" data-gumroad-overlay-checkout="true">Acheter — 39,90 € une fois</a>
 </div>
 <p class="phone-note"><span aria-hidden="true">📱</span> Sur ton téléphone ? Prends l'essai maintenant : le lien de téléchargement arrive dans ta boîte mail, prêt pour ton Mac.</p>
+<button type="button" class="button send-mac" data-sent="" onclick="h707SendToMac(this)"><span aria-hidden="true">💻</span> Envoyer le lien vers mon Mac</button>
+<script>
+function h707SendToMac(b){
+  var url=location.href.split('#')[0].split('?')[0];
+  try{ if(window.goatcounter&&goatcounter.count){goatcounter.count({path:'envoi-lien-mac',title:'Envoi du lien vers le Mac',event:true});} }catch(e){}
+  if(navigator.share){ navigator.share({title:document.title,url:url}).catch(function(){}); return; }
+  location.href='mailto:?subject='+encodeURIComponent('H 707')+'&body='+encodeURIComponent(url);
+}
+</script>
 <ul class="trust">
     <li>Sans abonnement</li>
     <li>Intel et Apple Silicon</li>
