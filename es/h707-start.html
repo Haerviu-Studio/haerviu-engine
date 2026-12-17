@@ -72,8 +72,8 @@ Los nombres de los menús aparecen en francés, como en la app.</p>
 
 <nav class="lesson-toc">
 <a href="#install">01 — Instalación</a><a href="#licence">02 — Prueba y licencia</a>
-<a href="#sound">03 — Configurar el sonido</a><a href="#mc707">04 — MC-707</a><a href="#no-sound">05 — ¿Sin sonido?</a>
-<a href="#devices">06 — Dispositivos</a><a href="#help">07 — Ayuda</a>
+<a href="#sound">03 — Configurar el sonido</a><a href="#mc707">04 — MC-707</a><a href="#tr8s">05 — TR-8S</a><a href="#no-sound">06 — ¿Sin sonido?</a>
+<a href="#devices">07 — Dispositivos</a><a href="#help">08 — Ayuda</a>
 </nav>
 
 <section class="block guide">
@@ -133,13 +133,29 @@ Si sus salidas de audio ya van por cable a tu mesa o a tus altavoces, deja el St
 La página de configuración muestra <i>Clock OUT</i> y <i>START / STOP OUT</i>, y <b>TRANSPORT TEST</b> sirve para comprobarlo. Si la máquina no sigue, revisa el ajuste de sincronización en su menú SYSTEM.</li>
 <li><b>Escenas y clips.</b> <b>Studio › Télécommande scènes / clips MC-707…</b> lanza escenas y clips desde el ordenador.
 Su <i>Control Channel</i> debe coincidir con el Control Channel de la MC-707 (SYSTEM › MIDI; canal 16 de fábrica).</li>
+<li><b>Ajustes en la MC-707 (una vez).</b> <b>SYSTEM › USB › USB Driver: VENDOR</b>, luego apaga y vuelve a encender la MC-707, con el controlador MC-707 de Roland para Mac instalado: así llegan las 8 pistas por separado (vuelve a GENERIC para la app de iPhone / iPad).
+<b>SYSTEM › SYNC/TEMPO</b>: sincronización en <b>AUTO</b> (o USB), para que la máquina siga el reloj y el Play de H&nbsp;707. El botón <b>MC</b>, junto a Play, decide si Play arranca también la MC-707.</li>
 </ol>
 <div class="guide-gallery"><figure class="shot"><a href="../images/h707/start-choice.jpg"><img src="../images/h707/start-choice.jpg" alt="Al arrancar: elige PROJET MC-707 o PROJET VIDE." loading="lazy"></a><figcaption>Al arrancar: elige PROJET MC-707 o PROJET VIDE.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-setup.jpg"><img src="../images/h707/mc707-setup.jpg" alt="H 707 › Preferences…: la página de configuración de la MC-707 (MIDI, audio, sincronización)." loading="lazy"></a><figcaption>H&nbsp;707 › Preferences…: la página de configuración de la MC-707 (MIDI, audio, sincronización).</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-project.jpg"><img src="../images/h707/mc707-project.jpg" alt="El proyecto MC-707: pistas T1 a T8 y los pads de performance." loading="lazy"></a><figcaption>El proyecto MC-707: pistas T1 a T8 y los pads de performance.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-step.jpg"><img src="../images/h707/mc707-step.jpg" alt="STEP / TR-REC: leer, editar y devolver los pasos de un clip." loading="lazy"></a><figcaption>STEP / TR-REC: leer, editar y devolver los pasos de un clip.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-presets.jpg"><img src="../images/h707/mc707-presets.jpg" alt="La biblioteca de presets MC-707: explorar y escuchar Tones." loading="lazy"></a><figcaption>La biblioteca de presets MC-707: explorar y escuchar Tones.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-remote.jpg"><img src="../images/h707/mc707-remote.jpg" alt="Control remoto de escenas / clips: Control Channel, escenas y clips." loading="lazy"></a><figcaption>Control remoto de escenas / clips: Control Channel, escenas y clips.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-matrix.jpg"><img src="../images/h707/mc707-matrix.jpg" alt="Matriz de performance: 8 pistas × 16 clips." loading="lazy"></a><figcaption>Matriz de performance: 8 pistas × 16 clips.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-scenes.jpg"><img src="../images/h707/mc707-scenes.jpg" alt="Creador de escenas virtuales: 16 macros de clips." loading="lazy"></a><figcaption>Creador de escenas virtuales: 16 macros de clips.</figcaption></figure></div>
 <p>Después, explora los Tones, lee y edita clips: mira las <a href="../h707-learn.html" class="inline-link">lecciones</a> (en inglés).</p>
 </div></article>
 
+<article class="lesson" id="tr8s"><div class="lesson-text">
+<div class="card-number">05 / TR-8S</div>
+<h3>Conecta tu Roland TR-8S</h3>
+<p>La página <b>TR-8S</b> de H&nbsp;707 (pestaña arriba) toca paso a paso los 11 instrumentos de la TR-8S, a tempo con la MC-707, y graba tus golpes.</p>
+<ol>
+<li><b>Conéctala por USB.</b> Su sonido llega al Mac por ese cable. El botón <b>ENCEINTES</b> de la página lo saca por tus altavoces con el resto de H&nbsp;707 durante la reproducción. Si la TR-8S también está conectada por cable de audio a tu mesa, apaga ENCEINTES (sonido doble).</li>
+<li><b>Tempo Sync en AUTO.</b> En la TR-8S: <b>UTILITY › SYNC/TEMPO › Tempo Sync: AUTO</b>. En MIDI ignora el inicio y el reloj que llegan del Mac por USB, y <b>PRENDRE SON MOTIF</b> (tomar su patrón) no recibe nada. AUTO acepta el USB y la toma MIDI.</li>
+<li><b>Canales MIDI.</b> Por defecto, H&nbsp;707 toca los instrumentos en el canal 10 y cambia de kit en el canal 11 (página TR-8S › RÉGLAGES). Deben coincidir con la TR-8S.</li>
+<li><b>Los sonidos de tu TR-8S en la biblioteca.</b> Cada vez que guardas un proyecto, H&nbsp;707 guarda los sonidos del kit elegido que aún no están en <b>Música › H707 › Samples › TR-8S › BD, SD… › nombre del sonido.wav</b>. Los reconoce por su nombre: nunca duplicados. El botón <b>→ SAMPLES</b> hace lo mismo cuando quieras.</li>
+<li><b>Dale los nombres de los sonidos (una vez).</b> La TR-8S no envía sus nombres por el cable. Con una tarjeta SD en la TR-8S: <b>UTILITY › BACKUP</b>, luego <b>UTILITY › STORAGE MODE</b> (la tarjeta aparece en el Finder como un disco «TR-8S»). En H&nbsp;707: página TR-8S › <b>RÉGLAGES</b> › importar los nombres de los kits, y elige en la tarjeta <b>ROLAND › TR-8S › BACKUP › tr8s_bak.txt</b>. Sal del STORAGE MODE. Luego elige el kit con las flechas o <b>LISTE</b>: aparecen su nombre y los de sus sonidos. Vuelve a hacer copia e importar si creas o renombras kits.</li>
+</ol>
+<p>La reproducción debe estar parada al guardar; si no, los sonidos se guardan en el siguiente guardado. Estos sonidos vienen de tu propia TR-8S y son para tu propio uso.</p>
+</div></article>
+
 <article class="lesson" id="no-sound"><div class="lesson-text">
-<div class="card-number">05 / ¿SIN SONIDO?</div>
+<div class="card-number">06 / ¿SIN SONIDO?</div>
 <h3>¿No oyes nada?</h3>
 <ol>
 <li>Revisa <i>Output Device</i> en <b>Studio › Système audio…</b>: ¿es el dispositivo donde están conectados tus altavoces o auriculares?</li>
@@ -151,7 +167,7 @@ Su <i>Control Channel</i> debe coincidir con el Control Channel de la MC-707 (SY
 </div></article>
 
 <article class="lesson" id="devices"><div class="lesson-text">
-<div class="card-number">06 / DISPOSITIVOS</div>
+<div class="card-number">07 / DISPOSITIVOS</div>
 <h3>Con o sin hardware</h3>
 <p>H&nbsp;707 funciona por sí solo, con sus instrumentos y efectos integrados y tus plug-ins.
 También se comunica por MIDI con tus sintetizadores y grooveboxes: la Roland MC-707 y los FANTOM 6 / 7 / 8
@@ -160,7 +176,7 @@ tienen control dedicado, pero no son obligatorios. Para seguir: las <a href="../
 </div></article>
 
 <article class="lesson" id="help"><div class="lesson-text">
-<div class="card-number">07 / AYUDA</div>
+<div class="card-number">08 / AYUDA</div>
 <h3>¿Algo no funciona?</h3>
 <p>H&nbsp;707 escribe un archivo de registro aquí: <code>~/Library/Logs/H 707/h707.log</code><br>
 En el Finder: <b>Ir › Ir a la carpeta…</b>, pega la ruta. Adjunta este archivo cuando nos escribas desde la página

@@ -97,6 +97,19 @@
         <loc>https://haerviuengine.com/fr/privacy</loc>
         <lastmod>2026-11-28</lastmod>
     </url>
+  <url><loc>https://haerviuengine.com/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/fr/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/de/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/es/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/it/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/pt/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/nl/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/sv/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/ja/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/ko/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/zh/h707-iphone</loc></url>
+  <url><loc>https://haerviuengine.com/mc-707-iphone-app</loc></url>
+  <url><loc>https://haerviuengine.com/fr/mc-707-iphone-app</loc></url>
 
   <url>
     <loc>https://haerviuengine.com/h707-start</loc>
@@ -118,17 +131,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://haerviuengine.com/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/fr/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/de/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/es/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/it/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/pt/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/nl/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/sv/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/ja/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/ko/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/zh/h707-iphone</loc></url>
-  <url><loc>https://haerviuengine.com/mc-707-iphone-app</loc></url>
-  <url><loc>https://haerviuengine.com/fr/mc-707-iphone-app</loc></url>
 </urlset>
