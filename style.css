@@ -718,3 +718,6 @@ footer{
 .badge-appstore:focus-visible{ outline:2px solid #fff; outline-offset:4px; border-radius:9px; }
 @media(max-width:800px){ .actions .badge-appstore{ justify-content:center; } }
 /* /LOGO APP STORE */
+
+/* 18 déc. 2026 : le menu mobile caché (hors écran à droite) élargissait la page sur téléphone */
+html{overflow-x:clip}
