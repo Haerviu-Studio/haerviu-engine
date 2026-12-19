@@ -695,6 +695,16 @@ footer{
 .send-mac{ display:none; margin-top:12px; }
 @media (hover:none) and (pointer:coarse){ .send-mac{ display:inline-flex; gap:8px; align-items:center; } }
 
+/* LOGO APP STORE */
+.badge-appstore{ display:inline-flex; align-items:center; }
+.badge-appstore img{ display:block; height:54px; width:auto; }
+.badge-appstore:focus-visible{ outline:2px solid #fff; outline-offset:4px; border-radius:9px; }
+@media(max-width:800px){ .actions .badge-appstore{ justify-content:center; } }
+/* /LOGO APP STORE */
+
+/* 18 déc. 2026 : le menu mobile caché (hors écran à droite) élargissait la page sur téléphone */
+html{overflow-x:clip}
+
 /* ASTUCES */
 .tips{ padding-bottom:64px; }
 .tips h2{ margin-bottom:10px; }
@@ -711,13 +721,3 @@ footer{
 .tip .actions,.tips-actions{ margin-top:20px; }
 @media(max-width:800px){ .tip{ grid-template-columns:1fr; gap:24px; } .tip-video{ width:100%; max-width:300px; margin:0 auto; } .tip h3{ font-size:25px; } }
 /* /ASTUCES */
-
-/* LOGO APP STORE */
-.badge-appstore{ display:inline-flex; align-items:center; }
-.badge-appstore img{ display:block; height:54px; width:auto; }
-.badge-appstore:focus-visible{ outline:2px solid #fff; outline-offset:4px; border-radius:9px; }
-@media(max-width:800px){ .actions .badge-appstore{ justify-content:center; } }
-/* /LOGO APP STORE */
-
-/* 18 déc. 2026 : le menu mobile caché (hors écran à droite) élargissait la page sur téléphone */
-html{overflow-x:clip}
