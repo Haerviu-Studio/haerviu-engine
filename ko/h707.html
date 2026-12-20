@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H 707 — 스템 분리를 갖춘 Mac용 DAW, 하드웨어를 위해 만들다 | HAERVIU LABS</title>
+<meta name="description" content="H 707은 Mac용 완전한 DAW(디지털 오디오 워크스테이션)입니다. 오디오·MIDI·악기 트랙, VST3와 Audio Unit 플러그인, 믹싱, 내장 스템 분리와 MIDI 클록을 갖추고 있으며, Roland MC-707이 있어도 없어도 사용할 수 있습니다.">
+<meta name="keywords" content="DAW, Mac용 DAW, 디지털 오디오 워크스테이션, 음악 제작 소프트웨어, macOS 음악 소프트웨어, 스템 분리, 스템 스플리터, 곡을 스템으로 분리, 보컬 제거, Roland MC-707, MC-707 에디터, TR-8S, 그루브박스, MIDI 시퀀서, 피아노 롤, VST3, Audio Unit, 믹싱, 녹음, H 707">
+<link rel="canonical" href="https://haerviuengine.com/ko/h707">
+<link rel="alternate" hreflang="en" href="https://haerviuengine.com/h707">
+<link rel="alternate" hreflang="fr" href="https://haerviuengine.com/fr/h707">
+<link rel="alternate" hreflang="de" href="https://haerviuengine.com/de/h707">
+<link rel="alternate" hreflang="es" href="https://haerviuengine.com/es/h707">
+<link rel="alternate" hreflang="it" href="https://haerviuengine.com/it/h707">
+<link rel="alternate" hreflang="pt-BR" href="https://haerviuengine.com/pt/h707">
+<link rel="alternate" hreflang="nl" href="https://haerviuengine.com/nl/h707">
+<link rel="alternate" hreflang="sv" href="https://haerviuengine.com/sv/h707">
+<link rel="alternate" hreflang="ja" href="https://haerviuengine.com/ja/h707">
+<link rel="alternate" hreflang="ko" href="https://haerviuengine.com/ko/h707">
+<link rel="alternate" hreflang="zh-Hans" href="https://haerviuengine.com/zh/h707">
+<link rel="alternate" hreflang="x-default" href="https://haerviuengine.com/h707">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="H 707 — 스템 분리를 갖춘 Mac용 DAW, 하드웨어를 위해 만들다 | HAERVIU LABS">
+<meta property="og:description" content="H 707은 Mac용 완전한 DAW(디지털 오디오 워크스테이션)입니다. 오디오·MIDI·악기 트랙, VST3와 Audio Unit 플러그인, 믹싱, 내장 스템 분리와 MIDI 클록을 갖추고 있으며, Roland MC-707이 있어도 없어도 사용할 수 있습니다.">
+<meta property="og:url" content="https://haerviuengine.com/ko/h707">
+<meta property="og:site_name" content="Haerviu Engine">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="H 707 — 스템 분리를 갖춘 Mac용 DAW, 하드웨어를 위해 만들다 | HAERVIU LABS">
+<meta name="twitter:description" content="H 707은 Mac용 완전한 DAW(디지털 오디오 워크스테이션)입니다. 오디오·MIDI·악기 트랙, VST3와 Audio Unit 플러그인, 믹싱, 내장 스템 분리와 MIDI 클록을 갖추고 있으며, Roland MC-707이 있어도 없어도 사용할 수 있습니다.">
+<link rel="stylesheet" href="../style.css">
+<style id="lang-switch-css">
+.lang-switch{display:flex;gap:4px;margin-left:auto;margin-right:14px;padding:4px;border:1px solid rgba(255,255,255,.12);border-radius:999px}
+.lang-switch a{padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#9da2b0}
+.lang-switch a:hover{color:#fff}
+.lang-switch a[aria-current]{background:#f5f5f7;color:#090a0e}
+.lang-menu{position:relative;margin-left:auto;margin-right:14px}
+.lang-menu summary{list-style:none;cursor:pointer;padding:7px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#f5f5f7}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu div{position:absolute;right:0;top:calc(100% + 6px);z-index:50;display:grid;min-width:150px;padding:6px;background:#12141a;border:1px solid rgba(255,255,255,.12);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.lang-menu div a{padding:8px 12px;border-radius:9px;font-size:13px;color:#c9ccd6}
+.lang-menu div a:hover{background:rgba(255,255,255,.08);color:#fff}
+.lang-menu div a[aria-current]{background:#f5f5f7;color:#090a0e;font-weight:700}
+</style>
+<script type="application/ld+json" id="ld-h707">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "H 707", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Digital audio workstation (DAW)", "operatingSystem": "macOS 13 or later (Intel and Apple Silicon)", "softwareVersion": "1.1.3", "description": "하드웨어 스튜디오와 Roland MC-707(선택 사항)을 위해 만든, 스템 분리를 내장한 Mac용 완전한 DAW(디지털 오디오 워크스테이션).", "featureList": ["Audio, MIDI and instrument tracks", "VST3 and Audio Unit plug-ins", "Mixing with EQ and compressor", "Built-in stem separation (vocals, drums, bass, other), offline", "Piano roll and step sequencer", "Stable MIDI clock", "Roland MC-707 and TR-8S control (optional)", "WAV export", "English or French interface"], "url": "https://haerviuengine.com/h707", "inLanguage": ["en", "fr"], "publisher": {"@type": "Organization", "name": "HAERVIU LABS", "url": "https://haerviuengine.com"}, "offers": {"@type": "Offer", "price": "39.90", "priceCurrency": "EUR", "url": "https://haerviu.gumroad.com/l/h707", "availability": "https://schema.org/InStock"}}</script>
+</head>
+<body>
+
+<header>
+<a class="brand" href="../index.html">
+    <div class="logo">H</div>
+    <div class="brand-name">HAERVIU ENGINE</div>
+</a>
+<details class="lang-menu"><summary aria-label="Language">🌐 KO ▾</summary><div><a href="../h707.html" lang="en" hreflang="en">English</a><a href="../fr/h707.html" lang="fr" hreflang="fr">Français</a><a href="../de/h707.html" lang="de" hreflang="de">Deutsch</a><a href="../es/h707.html" lang="es" hreflang="es">Español</a><a href="../it/h707.html" lang="it" hreflang="it">Italiano</a><a href="../pt/h707.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="../nl/h707.html" lang="nl" hreflang="nl">Nederlands</a><a href="../sv/h707.html" lang="sv" hreflang="sv">Svenska</a><a href="../ja/h707.html" lang="ja" hreflang="ja">日本語</a><a href="h707.html" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="../zh/h707.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details>
+<button class="menu" aria-label="내비게이션 열기" aria-expanded="false">☰</button>
+<nav class="nav-links">
+    <a href="../index.html">홈</a>
+    <a href="h707.html">H 707 Mac</a>
+    <a href="h707-iphone.html">H 707 iPhone / iPad</a>
+    <a href="../music.html">음악</a>
+    <a href="../studio.html">스튜디오</a>
+    <a href="../methods.html">메서드</a>
+    <a href="../support.html">지원</a>
+</nav>
+</header>
+
+<nav class="product-bar" aria-label="H 707">
+  <a class="product-name" href="h707.html"><img src="../images/h707/logo-app.png" alt="H 707"></a>
+  <div class="product-tabs">
+    <a href="h707.html" aria-current="page">개요</a>
+    <a href="h707-version.html">버전 1.1.3</a>
+    <a href="h707-features.html">기능</a>
+    <a href="h707-compare.html">비교</a>
+    <a href="h707-start.html">시작하기</a>
+    <a href="h707-learn.html">H 707 배우기</a>
+    <a href="h707-buy.html">구매</a>
+  </div>
+</nav>
+
+<main>
+<section class="launch">
+<div class="launch-kicker"><span class="live-dot"></span>버전 1.1.3 · 지금 이용 가능</div>
+<h1 class="launch-title"><span class="neon">무료로 시작하고,</span><br>한 번만 결제하고,<br>평생 사용하세요.</h1>
+<p class="launch-lede"><b>H 707: Mac용 완전한 DAW.</b> 하나의 창에서 작곡, 녹음, 믹싱, 내보내기까지. Roland MC‑707이 있어도, 없어도.</p>
+<p class="launch-lede" id="new11"><b>1.1.3의 새 기능:</b> 실시간 믹서(재생 중에 볼륨, 팬, EQ, 리미터를 바로 들을 수 있습니다) · 모든 트랙에 사이드체인 · 템포가 흔들리는 곡도 그리드에 맞춤 · 어떤 곡이든 오프라인으로 스템 분리 · MC-707과 TR-8S 페이지. 무료 업데이트입니다.</p>
+<div class="launch-actions">
+    <a class="button neon-button" href="https://gumroad.com/checkout?product=expbs&quantity=1&price=0">7일 무료 체험</a>
+    <a class="button gumroad-button-site" href="https://haerviu.gumroad.com/l/h707" data-gumroad-overlay-checkout="true">구매 — €39.90, 1회 결제</a>
+</div>
+<p class="phone-note"><span aria-hidden="true">📱</span> 지금 휴대폰으로 보고 계신가요? 지금 체험판을 받아 두세요. 다운로드 링크가 메일함으로 와서 Mac에서 바로 열 수 있습니다.</p>
+<button type="button" class="button send-mac" data-sent="" onclick="h707SendToMac(this)"><span aria-hidden="true">💻</span> 내 Mac으로 링크 보내기</button>
+<script>
+function h707SendToMac(b){
+  var url=location.href.split('#')[0].split('?')[0];
+  try{ if(window.goatcounter&&goatcounter.count){goatcounter.count({path:'envoi-lien-mac',title:'Envoi du lien vers le Mac',event:true});} }catch(e){}
+  if(navigator.share){ navigator.share({title:document.title,url:url}).catch(function(){}); return; }
+  location.href='mailto:?subject='+encodeURIComponent('H 707')+'&body='+encodeURIComponent(url);
+}
+</script>
+<ul class="trust">
+    <li>구독 없음</li>
+    <li>Intel &amp; Apple Silicon</li>
+    <li>Apple 서명 및 공증 완료</li>
+</ul>
+</section>
+
+<figure class="shot"><img src="../images/h707/mixer.jpg" alt="어레인지먼트, 믹서, 스펙트럼 애널라이저가 보이는 H 707 메인 창" loading="lazy"><figcaption>어레인지먼트, 믹서, 실시간 스펙트럼 애널라이저를 하나의 창에.</figcaption></figure>
+
+<section class="offer" aria-label="가격">
+<div class="offer-card">
+    <div class="offer-tag">시작하려면</div>
+    <div class="offer-name">체험판</div>
+    <div class="offer-price">€0 <small>/ 7일</small></div>
+    <ul>
+    <li>H 707 앱 전체</li>
+    <li>모든 기능 사용 가능</li>
+    <li>내 VST3 / Audio Units 플러그인</li>
+    <li>MC-707이 있어도, 없어도</li>
+    </ul>
+    <a class="button neon-button" href="https://gumroad.com/checkout?product=expbs&quantity=1&price=0">무료로 체험하기</a>
+</div>
+<div class="offer-card best">
+    <div class="offer-tag">추천</div>
+    <div class="offer-name">라이선스</div>
+    <div class="offer-price">€39.90 <small>/ 1회</small></div>
+    <ul>
+    <li>구독은 영원히 없습니다</li>
+    <li>WAV 내보내기와 스템</li>
+    <li>최대 3대의 Mac, Intel 및 Apple Silicon</li>
+    <li>Apple 서명 및 공증 완료</li>
+    </ul>
+    <a class="button primary gumroad-button-site" href="https://haerviu.gumroad.com/l/h707" data-gumroad-overlay-checkout="true">H 707 구매</a>
+</div>
+</section>
+
+<figure class="promo"><video autoplay muted loop playsinline controls preload="metadata" poster="images/h707/promo-en.jpg" aria-label="H 707 출시 영상"><source src="../media/h707-promo-en.mp4" type="video/mp4"></video></figure>
+
+<section class="block">
+<div class="section-label">왜 H 707인가</div>
+<h2>그루브박스가 스튜디오의 중심이 됩니다.</h2>
+<p>그루브박스는 빠르고 재미있지만, 그것만으로는 작은 화면과 몇 개의 노브가 전부입니다.
+H 707은 MC-707에 큰 화면, 타임라인, 믹서를 더해 주면서도 손으로 만지는
+감각은 그대로 둡니다. 연주는 여전히 기기로 하고, H 707이 그 흐름을 따라갑니다.</p>
+<div class="grid3">
+<div class="panel">
+    <div class="card-number">01 / 연주</div>
+    <h3>하드웨어가 먼저</h3>
+    <p>신시사이저, 드럼 머신, MIDI 장비를 녹음하고 연주하세요. MC-707이 있다면 클립과 스텝 패턴을 읽어 오고, 컴퓨터에서 씬을 실행하며, 8개 트랙을 USB로 각각 따로 녹음할 수 있습니다.</p>
+</div>
+<div class="panel">
+    <div class="card-number">02 / 싱크</div>
+    <h3>모든 것을 위한 하나의 클록</h3>
+    <p>전용 클록 엔진이 별도의 프로세스에서 MIDI 클록을 보내기 때문에, 컴퓨터가 바쁠 때도 드럼 머신과 신시사이저가 정확히 맞물려 돌아갑니다.</p>
+</div>
+<div class="panel">
+    <div class="card-number">03 / 완성</div>
+    <h3>잼에서 트랙으로</h3>
+    <p>녹음하고, 피아노 롤에서 편집하고, 플러그인 악기를 더하고, EQ와 컴프레서로 믹싱한 뒤, 내보내거나 믹스를 스템으로 분리하세요.</p>
+</div>
+</div>
+</section>
+
+<!-- captures-1.1 -->
+<section class="block">
+<div class="section-label">스템 분리 내장</div>
+<h2>어떤 곡이든 스템으로.</h2>
+<p>H 707에서 곡을 열고, 클립을 선택한 뒤 <b>Split the selected clip</b>을 클릭하세요.
+1~2분 뒤, 어레인지먼트에 보컬, 드럼, 베이스, 기타(other)의 새 트랙 4개가 나타납니다.
+모든 작업은 Mac에서 이루어지며, 아무것도 업로드되지 않습니다. 그다음 보컬을 뮤트하고, 베이스를 솔로로 듣고,
+EQ와 컴프레션을 더해 나만의 리믹스를 만들어 보세요.</p>
+<div class="grid2">
+<figure class="shot"><img src="../images/h707/stems-split.jpg" alt="스템 분리 버튼이 있는 H 707의 Import 창" loading="lazy"><figcaption>1. Import 창에서 곡을 고르거나, 선택한 클립을 분리합니다.</figcaption></figure>
+<figure class="shot"><img src="../images/h707/stems-tracks.jpg" alt="H 707에서 보컬, 드럼, 베이스, 기타 트랙으로 분리된 곡" loading="lazy"><figcaption>2. 보컬, 드럼, 베이스, 기타(other)의 새 트랙 4개가 믹싱을 기다립니다.</figcaption></figure>
+</div>
+<h2 style="margin-top:48px">TR-8S를 조종하세요.</h2>
+<p>Roland TR-8S를 Mac에 연결하면, <b>TR-8S</b> 페이지에 11개 악기가 스텝 그리드로 표시됩니다.
+스텝을 클릭하고, 액센트를 더하고, 패턴과 키트를 바꾸고, 기기에서 직접 또는
+스피커로 들어 보세요. TR-8S는 선택 사항입니다.</p>
+<figure class="shot"><img src="../images/h707/tr8s.jpg" alt="스텝 그리드가 보이는 H 707의 TR-8S 페이지" loading="lazy"><figcaption>TR-8S 페이지: 11개 악기, 16스텝, 액센트와 사운드.</figcaption></figure>
+</section>
+
+<section class="block">
+<div class="section-label">내부 화면</div>
+<h2>보면서 작업하도록 만들었습니다.</h2>
+<div class="grid2">
+<figure class="shot"><img src="../images/h707/eq.jpg" alt="스펙트럼 애널라이저가 있는 H 707 채널 EQ" loading="lazy"><figcaption>실시간 스펙트럼 애널라이저가 있는 채널 EQ.</figcaption></figure>
+<figure class="shot"><img src="../images/h707/compressor.jpg" alt="H 707 컴프레서" loading="lazy"><figcaption>깨끗한 디지털부터 옵티컬까지, 여러 모델을 갖춘 컴프레서.</figcaption></figure>
+</div>
+<div class="grid2" style="margin-top:16px">
+<figure class="shot"><img src="../images/h707/mc707-tracks.jpg" alt="H 707의 MC-707 트랙과 퍼포먼스 패드" loading="lazy"><figcaption>클립 패드와 노트 패드가 있는 MC-707의 8개 트랙.</figcaption></figure>
+<figure class="shot"><img src="../images/h707/hmatrix.jpg" alt="H 707의 H-Matrix 신시사이저" loading="lazy"><figcaption>내장 신시사이저 H-Matrix.</figcaption></figure>
+</div>
+</section>
+
+<section class="system">
+<div class="section-label">현황</div>
+<h2>실제 스튜디오에서 만들었습니다.</h2>
+<p>H 707은 <a href="../studio.html" class="inline-link">스튜디오</a> 페이지에 소개된 악기들과 함께 매일 개발되고 테스트됩니다.
+버전 1.1.3은 macOS 13 이상에서 지금 바로 이용할 수 있습니다.
+질문과 의견은 <a href="../support.html" class="inline-link">지원</a> 페이지에서 언제든 환영합니다.</p>
+</section>
+</main>
+
+<footer>
+    <div>© 2026 HAERVIU ENGINE — CREATIVE MUSIC SYSTEM</div>
+    <div class="footer-links">
+        <a href="../support.html">지원</a>
+        <a href="../privacy.html">개인정보 처리방침</a>
+        <a href="mailto:contact@haerviuengine.com">문의</a>
+    </div>
+</footer>
+<script src="../script.js"></script>
+<script src="https://gumroad.com/js/gumroad.js"></script>
+<script data-goatcounter="https://haerviu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
