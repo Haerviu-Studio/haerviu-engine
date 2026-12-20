@@ -20,7 +20,7 @@ HAERVIU ENGINE will then guide them through the required setup step by step.
 
 ### Example
 
-> I have a Roland MC-707, Roland TR-8S, MX-1 and Cubase.
+> I have a Roland MC-707, Roland TR-8S and MX-1.
 > I want to record each machine separately.
 
 The future application will be designed to provide:
@@ -121,7 +121,6 @@ Initial equipment includes:
 - Roland MC-707
 - Roland TR-8S
 - Roland MX-1
-- Cubase
 
 Additional hardware and software will be progressively documented and tested.
 
@@ -176,7 +175,7 @@ The project is intentionally built from real-world use cases rather than theoret
 
 HAERVIU ENGINE is an independent project.
 
-It is not affiliated with, endorsed by, or sponsored by Roland, Akai Professional, Steinberg, Arturia, or any other equipment manufacturer unless explicitly stated.
+It is not affiliated with, endorsed by, or sponsored by Roland, Akai Professional, Arturia, or any other equipment manufacturer unless explicitly stated.
 
 Product names and trademarks belong to their respective owners.
 
