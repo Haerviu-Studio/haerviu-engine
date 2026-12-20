@@ -1,0 +1,11 @@
+{
+  // Réglage de l'hébergement Cloudflare (Workers, fichiers statiques).
+  // not_found_handling : une adresse inconnue sert 404.html, qui renvoie vers H 707 Mac.
+  "name": "haerviu-engine",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
