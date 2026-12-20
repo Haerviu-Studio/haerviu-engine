@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H 707 | HAERVIU LABS</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var langs = ['fr', 'de', 'es', 'it', 'pt', 'nl', 'sv', 'ja', 'ko', 'zh'];
+  var parts = location.pathname.split('/').filter(Boolean);
+  var lang = langs.indexOf(parts[0]) >= 0 ? parts[0] : '';
+  var page = parts[parts.length - 1] || '';
+  // Ancienne adresse avec « .html » ou sans : on essaie la page du même nom, sinon H 707 Mac.
+  var target = '/' + (lang ? lang + '/' : '') + 'h707';
+  if (/\.html$/.test(page)) {
+    target = '/' + parts.slice(0, -1).concat(page.replace(/\.html$/, '')).join('/');
+    if (target === location.pathname) target = '/' + (lang ? lang + '/' : '') + 'h707';
+  }
+  location.replace(target);
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=/h707">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main style="padding:80px 24px;text-align:center">
+<p><a href="/h707">H 707 — haerviuengine.com</a></p>
+</main>
+</body>
+</html>
