@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>H 707 versión 1.1.3 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS</title>
-<meta name="description" content="Novedades de H 707 1.1.3 para Mac: un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
+<title>H 707 versión 1.1.4 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS</title>
+<meta name="description" content="Novedades de H 707 1.1.4 para Mac: importación MIDI en pistas nuevas, un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
 <meta name="keywords" content="DAW, DAW para Mac, estación de trabajo de audio digital, software de producción musical, software de música para macOS, separación de stems, separador de stems, separar una canción en stems, quitar la voz, Roland MC-707, editor MC-707, TR-8S, groovebox, secuenciador MIDI, piano roll, VST3, Audio Unit, mezcla, grabación, H 707">
 <link rel="canonical" href="https://haerviuengine.com/es/h707-version">
 <link rel="alternate" hreflang="en" href="https://haerviuengine.com/h707-version">
@@ -22,13 +22,13 @@
 <meta name="robots" content="index, follow">
 <meta property="og:locale" content="es_ES">
 <meta property="og:type" content="website">
-<meta property="og:title" content="H 707 versión 1.1.3 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS">
-<meta property="og:description" content="Novedades de H 707 1.1.3 para Mac: un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
+<meta property="og:title" content="H 707 versión 1.1.4 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS">
+<meta property="og:description" content="Novedades de H 707 1.1.4 para Mac: importación MIDI en pistas nuevas, un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
 <meta property="og:url" content="https://haerviuengine.com/es/h707-version">
 <meta property="og:site_name" content="Haerviu Engine">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="H 707 versión 1.1.3 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS">
-<meta name="twitter:description" content="Novedades de H 707 1.1.3 para Mac: un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
+<meta name="twitter:title" content="H 707 versión 1.1.4 — Mezclador en tiempo real, sidechain, tempo fijo, stems | HAERVIU LABS">
+<meta name="twitter:description" content="Novedades de H 707 1.1.4 para Mac: importación MIDI en pistas nuevas, un mezclador en tiempo real, sidechain en cada pista, canciones con tempo inestable fijadas a la rejilla, separación de stems integrada y una página TR-8S. Actualización gratuita para todas las licencias.">
 <link rel="stylesheet" href="../style.css">
 <style id="lang-switch-css">
 .lang-switch{display:flex;gap:4px;margin-left:auto;margin-right:14px;padding:4px;border:1px solid rgba(255,255,255,.12);border-radius:999px}
@@ -68,7 +68,7 @@
   <a class="product-name" href="h707.html"><img src="../images/h707/logo-app.png" alt="H 707"></a>
   <div class="product-tabs">
     <a href="h707.html">Resumen</a>
-    <a href="h707-version.html" aria-current="page">Versión 1.1.3</a>
+    <a href="h707-version.html" aria-current="page">Versión 1.1.4</a>
     <a href="h707-features.html">Funciones</a>
     <a href="h707-compare.html">Comparar</a>
     <a href="h707-start.html">Primeros pasos</a>
@@ -79,11 +79,32 @@
 
 <main>
 <section class="hero page-hero">
-<div class="kicker">H 707 / VERSIÓN 1.1.3</div>
-<h1>Versión 1.1.3.</h1>
+<div class="kicker">H 707 / VERSIÓN 1.1.4</div>
+<h1>Versión 1.1.4.</h1>
 <p class="description">
-La versión 1.1.3 ya está disponible (20 de diciembre de 2026), una actualización gratuita para todas las licencias. Ajusta a la rejilla las canciones cuyo tempo se mueve, trae un mezclador en tiempo real y hace fiable la reproducción con la MC-707 y la TR-8S. Abajo: las novedades, lo que llegó con la 1.1 y la 1.0, y lo que viene después.
+La versión 1.1.4 ya está disponible (21 de diciembre de 2026), una actualización gratuita para todas las licencias. Importa archivos MIDI en pistas nuevas, que el Sampler integrado toca al momento, y hace que PLAY espere a que termine el análisis del tempo de una canción. Abajo: las novedades, lo que llegó con la 1.1.3, la 1.1 y la 1.0, y lo que viene después.
 </p>
+</section>
+
+<section class="block" id="new114sec">
+<div class="section-label">NOVEDADES DE LA 1.1.4</div>
+<div class="timeline">
+<div class="milestone">
+    <div class="card-number">MIDI</div>
+    <h3>Archivos MIDI en pistas nuevas</h3>
+    <p>Arrastra un archivo .mid a H 707, o usa IMPORT A .MID INTO NEW TRACKS… en la ventana Import: cada parte del archivo se convierte en su propia pista, que el Sampler integrado toca al momento. Cambia el sonido, edita las notas y mézclala como cualquier otra pista. Si lo sueltas en T1–T8, va a la MC-707 como antes.</p>
+</div>
+<div class="milestone">
+    <div class="card-number">RESULTADO</div>
+    <h3>Un resultado de importación claro</h3>
+    <p>Un recuadro grande te dice qué se ha importado y qué aún no está escrito en la MC-707.</p>
+</div>
+<div class="milestone">
+    <div class="card-number">TEMPO</div>
+    <h3>PLAY espera el análisis del tempo</h3>
+    <p>Cuando importas una canción, H 707 mide su tempo. Ahora PLAY espera a que termine ese análisis, así el tempo ya no salta una vez iniciada la reproducción.</p>
+</div>
+</div>
 </section>
 
 <section class="block" id="new113sec">
