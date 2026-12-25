@@ -73,7 +73,7 @@
   <a class="product-name" href="h707.html"><img src="../images/h707/logo-app.png" alt="H 707"></a>
   <div class="product-tabs">
     <a href="h707.html">Overzicht</a>
-    <a href="h707-version.html">Versie 1.1.5</a>
+    <a href="h707-version.html">Versie 1.1.6</a>
     <a href="h707-features.html">Functies</a>
     <a href="h707-compare.html">Vergelijken</a>
     <a href="h707-start.html" aria-current="page">Aan de slag</a>
@@ -152,9 +152,9 @@ Gaan zijn audio-uitgangen al met een kabel naar je mixer of speakers, laat de St
 <li><b>Sync.</b> Zet in <b>Studio › Synchronization</b> de MIDI-clock voor de MC-707 aan (en Start / Stop als Play in H&nbsp;707 de machine moet starten).
 De instellingenpagina toont <i>Clock OUT</i> en <i>START / STOP OUT</i>, en <b>TRANSPORT TEST</b> controleert het. Volgt de machine niet, controleer dan de sync-instelling in zijn menu SYSTEM.</li>
 <li><b>Scènes en clips.</b> <b>Studio › MC-707 scene / clip remote…</b> start scènes en clips vanaf de computer.
-Het <i>Control Channel</i> daarvan moet overeenkomen met het Control Channel van de MC-707 (SYSTEM › MIDI; af fabriek kanaal 16).</li>
-<li><b>Instellingen op de MC-707 (één keer).</b> <b>SYSTEM › USB › USB Driver: VENDOR</b>, zet de MC-707 daarna uit en weer aan, met de MC-707-driver van Roland voor Mac geïnstalleerd: zo krijg je de 8 tracks als aparte kanalen (zet hem terug op GENERIC voor de iPhone- / iPad-app).
-<b>SYSTEM › SYNC/TEMPO</b>: sync op <b>AUTO</b> (of USB), zodat de machine de clock en Play van H&nbsp;707 volgt. Met de knop <b>MC</b> naast Play kies je of Play ook de MC-707 start.</li>
+Het <i>Control Channel</i> daarvan moet overeenkomen met het Control Channel van de MC-707 (SHIFT + KNOB ASSIGN › MIDI; af fabriek kanaal 16).</li>
+<li><b>Instellingen op de MC-707 (één keer).</b> <b>SHIFT + KNOB ASSIGN › CTRL › USB Driver: VENDOR</b>, zet de MC-707 daarna uit en weer aan, met de MC-707-driver van Roland voor Mac geïnstalleerd: zo krijg je de 8 tracks als aparte kanalen (zet hem terug op GENERIC voor de iPhone- / iPad-app).
+<b>SHIFT + KNOB ASSIGN</b>, tabblad MIDI: <b>MIDI Sync</b> op <b>AUTO</b>, <b>Rx Start/Stop</b> en <b>Rx Start/Stop USB</b> op <b>ON</b>, zodat de machine de clock en Play van H&nbsp;707 volgt. Met de knop <b>MC</b> naast Play kies je of Play ook de MC-707 start.</li>
 </ol>
 <div class="guide-gallery"><figure class="shot"><a href="../images/h707/start-choice.jpg"><img src="../images/h707/start-choice.jpg" alt="Bij het opstarten: kies MC-707 PROJECT of EMPTY PROJECT." loading="lazy"></a><figcaption>Bij het opstarten: kies MC-707 PROJECT of EMPTY PROJECT.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-setup.jpg"><img src="../images/h707/mc707-setup.jpg" alt="H 707 › Preferences…: de instellingenpagina van de MC-707 (MIDI, audio, sync)." loading="lazy"></a><figcaption>H&nbsp;707 › Preferences…: de instellingenpagina van de MC-707 (MIDI, audio, sync).</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-project.jpg"><img src="../images/h707/mc707-project.jpg" alt="Het MC-707-project: tracks T1 tot T8 en de performancepads." loading="lazy"></a><figcaption>Het MC-707-project: tracks T1 tot T8 en de performancepads.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-step.jpg"><img src="../images/h707/mc707-step.jpg" alt="STEP / TR-REC: de stappen van een clip lezen, bewerken en terugsturen." loading="lazy"></a><figcaption>STEP / TR-REC: de stappen van een clip lezen, bewerken en terugsturen.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-presets.jpg"><img src="../images/h707/mc707-presets.jpg" alt="De presetbibliotheek van de MC-707: Tones doorbladeren en beluisteren." loading="lazy"></a><figcaption>De presetbibliotheek van de MC-707: Tones doorbladeren en beluisteren.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-remote.jpg"><img src="../images/h707/mc707-remote.jpg" alt="Bediening van scènes / clips: Control Channel, scènes en clips." loading="lazy"></a><figcaption>Bediening van scènes / clips: Control Channel, scènes en clips.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-matrix.jpg"><img src="../images/h707/mc707-matrix.jpg" alt="Performancematrix: de 8 tracks × 16 clips." loading="lazy"></a><figcaption>Performancematrix: de 8 tracks × 16 clips.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-scenes.jpg"><img src="../images/h707/mc707-scenes.jpg" alt="Bouwer voor virtuele scènes: 16 macro’s van clips." loading="lazy"></a><figcaption>Bouwer voor virtuele scènes: 16 macro’s van clips.</figcaption></figure></div>
 <p>Blader daarna door de Tones, lees en bewerk clips: zie de <a href="h707-learn.html" class="inline-link">lessen</a>.</p>
@@ -165,7 +165,8 @@ Het <i>Control Channel</i> daarvan moet overeenkomen met het Control Channel van
 <h3>Je Roland TR-8S aansluiten</h3>
 <p>De pagina <b>TR-8S</b> van H&nbsp;707 (tabblad bovenaan) speelt de 11 instrumenten van de TR-8S stap voor stap, in de maat met de MC-707, en neemt je slagen op.</p>
 <ol>
-<li><b>Sluit hem aan via USB.</b> Zijn geluid komt via die kabel binnen op de Mac. De knop <b>SPEAKERS</b> op de pagina speelt hem tijdens het afspelen via je speakers af, samen met de rest van H&nbsp;707. Is de TR-8S ook met een audiokabel op je mixer aangesloten, zet SPEAKERS dan uit (dubbel geluid).</li>
+<li><b>Sluit hem aan via USB.</b> Zijn geluid komt via die kabel binnen op de Mac. Zet <b>SPEAKERS</b> aan: je hoort de TR-8S op de uitgang die bij <i>Output Device</i> is gekozen, ook als alles stilstaat en zonder Studio Master.</li>
+<li><b>Met een audiokabel op de MC-707 aangesloten?</b> Zet <b>INPUT</b> aan op de MC-707 en verhoog het niveau met <b>VALUE</b>; doe dit opnieuw na elke herstart van de MC-707. Laat SPEAKERS dan uit, anders hoor je het geluid dubbel.</li>
 <li><b>Tempo Sync op AUTO.</b> Op de TR-8S: <b>UTILITY › SYNC/TEMPO › Tempo Sync: AUTO</b>. Op MIDI negeert hij de start en de clock die via USB van de Mac komen, en ontvangt <b>GRAB ITS PATTERN</b> (zijn patroon overnemen) niets. AUTO accepteert USB en de MIDI-aansluiting.</li>
 <li><b>MIDI-kanalen.</b> Standaard speelt H&nbsp;707 de instrumenten op kanaal 10 en wisselt het kits op kanaal 11 (pagina TR-8S › SETTINGS). Ze moeten overeenkomen met de TR-8S.</li>
 <li><b>Je TR-8S-klanken in de bibliotheek.</b> Telkens als je een project bewaart, zet H&nbsp;707 de klanken van de gekozen kit die er nog niet in staan in <b>Muziek › H707 › Samples › TR-8S › BD, SD… › klanknaam.wav</b>. Het herkent ze aan hun naam: nooit een dubbele. De knop <b>→ SAMPLES</b> doet hetzelfde wanneer je wilt.</li>
@@ -180,6 +181,7 @@ Het <i>Control Channel</i> daarvan moet overeenkomen met het Control Channel van
 <ol>
 <li>Controleer <i>Output Device</i> in <b>Studio › Audio system…</b>: is het het apparaat waarop je speakers of koptelefoon zijn aangesloten?</li>
 <li>Blijft een USB-instrument stil? Zet de Studio Master aan (stap 03).</li>
+<li>Blijft de TR-8S stil? Zet <b>SPEAKERS</b> aan op de TR-8S-pagina.</li>
 <li>Beweegt er geen enkele ingangsmeter? Controleer de toegang tot de microfoon (stap 01).</li>
 <li>Controleer het volume van je interface, mixer en speakers.</li>
 <li>Wacht na het los- en weer aankoppelen van een USB-apparaat een paar seconden: H&nbsp;707 probeert het vanzelf opnieuw te openen. Komt het geluid niet terug, sluit H&nbsp;707 dan af en start het opnieuw.</li>
@@ -198,12 +200,12 @@ krijgen een eigen bediening, maar zijn niet verplicht. Volgende stappen: de <a h
 <article class="lesson" id="help"><div class="lesson-text">
 <div class="card-number">08 / HULP</div>
 <h3>Gaat er iets mis?</h3>
+<p>Alles over H&nbsp;707, pagina voor pagina: <a href="../manual/H707_Manual_NL.pdf" class="inline-link">de handleiding (PDF)</a></p>
 <p>H&nbsp;707 schrijft hier een logbestand: <code>~/Library/Logs/H 707/h707.log</code><br>
 In de Finder: <b>Ga › Ga naar map…</b>, plak het pad. Voeg dit bestand toe als je ons schrijft via de pagina
 <a href="../support.html" class="inline-link">Support</a>: zo vinden we snel de oorzaak.</p>
 </div></article>
 </section>
-</main>
 </main>
 
 <footer>

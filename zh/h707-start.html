@@ -73,7 +73,7 @@
   <a class="product-name" href="h707.html"><img src="../images/h707/logo-app.png" alt="H 707"></a>
   <div class="product-tabs">
     <a href="h707.html">概览</a>
-    <a href="h707-version.html">1.1.5 版</a>
+    <a href="h707-version.html">1.1.6 版</a>
     <a href="h707-features.html">功能</a>
     <a href="h707-compare.html">对比</a>
     <a href="h707-start.html" aria-current="page">快速上手</a>
@@ -152,9 +152,9 @@
 <li><b>同步。</b>在 <b>Studio › Synchronization</b> 中，为 MC-707 打开 MIDI 时钟（如果希望 H&nbsp;707 的播放也能启动机器，再打开 Start / Stop）。
 设置页面会显示 <i>Clock OUT</i> 和 <i>START / STOP OUT</i>，<b>TRANSPORT TEST</b> 可以进行检查。如果机器没有跟随，请检查它 SYSTEM 菜单中的同步设置。</li>
 <li><b>场景与片段。</b> <b>Studio › MC-707 scene / clip remote…</b> 可以在电脑上触发场景和片段。
-它的 <i>Control Channel</i> 必须与 MC-707 的 Control Channel 一致（SYSTEM › MIDI；出厂设置为通道 16）。</li>
-<li><b>MC-707 上的设置（只需一次）。</b> <b>SYSTEM › USB › USB Driver: VENDOR</b>，然后关闭 MC-707 再重新开机，并在 Mac 上安装 Roland 的 MC-707 驱动程序：这样 8 条轨道会作为独立通道传输（使用 iPhone / iPad App 时请改回 GENERIC）。
-<b>SYSTEM › SYNC/TEMPO</b>：同步设为 <b>AUTO</b>（或 USB），这样机器就会跟随 H&nbsp;707 的时钟和播放。播放键旁边的 <b>MC</b> 按钮用来选择播放时是否也启动 MC-707。</li>
+它的 <i>Control Channel</i> 必须与 MC-707 的 Control Channel 一致（SHIFT + KNOB ASSIGN › MIDI；出厂设置为通道 16）。</li>
+<li><b>MC-707 上的设置（只需一次）。</b> <b>SHIFT + KNOB ASSIGN › CTRL › USB Driver: VENDOR</b>，然后关闭 MC-707 再重新开机，并在 Mac 上安装 Roland 的 MC-707 驱动程序：这样 8 条轨道会作为独立通道传输（使用 iPhone / iPad App 时请改回 GENERIC）。
+<b>SHIFT + KNOB ASSIGN</b>，MIDI 标签页：<b>MIDI Sync</b> 设为 <b>AUTO</b>，<b>Rx Start/Stop</b> 和 <b>Rx Start/Stop USB</b> 设为 <b>ON</b>，这样机器就会跟随 H&nbsp;707 的时钟和播放。播放键旁边的 <b>MC</b> 按钮用来选择播放时是否也启动 MC-707。</li>
 </ol>
 <div class="guide-gallery"><figure class="shot"><a href="../images/h707/start-choice.jpg"><img src="../images/h707/start-choice.jpg" alt="启动时：选择 MC-707 PROJECT 或 EMPTY PROJECT。" loading="lazy"></a><figcaption>启动时：选择 MC-707 PROJECT 或 EMPTY PROJECT。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-setup.jpg"><img src="../images/h707/mc707-setup.jpg" alt="H 707 › Preferences…：MC-707 设置页面（MIDI、音频、同步）。" loading="lazy"></a><figcaption>H&nbsp;707 › Preferences…：MC-707 设置页面（MIDI、音频、同步）。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-project.jpg"><img src="../images/h707/mc707-project.jpg" alt="MC-707 工程：T1 到 T8 轨道和演奏打击垫。" loading="lazy"></a><figcaption>MC-707 工程：T1 到 T8 轨道和演奏打击垫。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-step.jpg"><img src="../images/h707/mc707-step.jpg" alt="STEP / TR-REC：读取、编辑并回传片段的步进。" loading="lazy"></a><figcaption>STEP / TR-REC：读取、编辑并回传片段的步进。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-presets.jpg"><img src="../images/h707/mc707-presets.jpg" alt="MC-707 预设库：浏览和试听 Tone。" loading="lazy"></a><figcaption>MC-707 预设库：浏览和试听 Tone。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-remote.jpg"><img src="../images/h707/mc707-remote.jpg" alt="场景 / 片段遥控：Control Channel、场景和片段。" loading="lazy"></a><figcaption>场景 / 片段遥控：Control Channel、场景和片段。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-matrix.jpg"><img src="../images/h707/mc707-matrix.jpg" alt="演奏矩阵：8 条轨道 × 16 个片段。" loading="lazy"></a><figcaption>演奏矩阵：8 条轨道 × 16 个片段。</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-scenes.jpg"><img src="../images/h707/mc707-scenes.jpg" alt="虚拟场景构建器：16 个片段宏。" loading="lazy"></a><figcaption>虚拟场景构建器：16 个片段宏。</figcaption></figure></div>
 <p>接下来浏览 Tone、读取和编辑片段：请看<a href="h707-learn.html" class="inline-link">课程</a>。</p>
@@ -165,7 +165,8 @@
 <h3>连接你的 Roland TR-8S</h3>
 <p>H&nbsp;707 的 <b>TR-8S</b> 页面（顶部的标签页）可以逐步演奏 TR-8S 的 11 个音色，与 MC-707 保持同步，还能录下你敲击的内容。</p>
 <ol>
-<li><b>用 USB 连接。</b>它的声音会通过这根线进入 Mac。页面上的 <b>SPEAKERS</b> 按钮会在播放时让它与 H&nbsp;707 的其他声音一起从你的音箱输出。如果 TR-8S 同时还用音频线接到你的调音台，请关闭 SPEAKERS（否则会听到两遍声音）。</li>
+<li><b>用 USB 连接。</b>它的声音会通过这根线进入 Mac。打开 <b>SPEAKERS</b>：即使处于停止状态、没有开启 Studio Master，你也能从 <i>Output Device</i> 中选择的输出听到 TR-8S。</li>
+<li><b>用音频线接到 MC-707？</b>在 MC-707 上点亮 <b>INPUT</b>，再用 <b>VALUE</b> 调高音量；MC-707 每次重启后都要重新设置。这时请关闭 SPEAKERS，否则会听到两遍声音。</li>
 <li><b>Tempo Sync 设为 AUTO。</b>在 TR-8S 上：<b>UTILITY › SYNC/TEMPO › Tempo Sync: AUTO</b>。设为 MIDI 时，它会忽略 Mac 通过 USB 发来的启动和时钟信号，<b>GRAB ITS PATTERN</b>（采集机器的节奏型）也收不到任何内容。AUTO 则同时接受 USB 和 MIDI 接口。</li>
 <li><b>MIDI 通道。</b>默认情况下，H&nbsp;707 在通道 10 上演奏音色，在通道 11 上切换套件（页面 TR-8S › SETTINGS）。它们必须与 TR-8S 上的设置一致。</li>
 <li><b>把你 TR-8S 的音色放进音色库。</b>每次保存工程时，H&nbsp;707 都会把所选套件中尚未保存的音色存到 <b>音乐 › H707 › Samples › TR-8S › BD, SD… › 音色名称.wav</b>。它按名称识别音色：绝不会重复。<b>→ SAMPLES</b> 按钮可以随时手动执行同样的操作。</li>
@@ -180,6 +181,7 @@
 <ol>
 <li>检查 <b>Studio › Audio system…</b> 中的 <i>Output Device</i>：它是不是接着你音箱或耳机的那台设备？</li>
 <li>USB 乐器没有声音？打开 Studio Master（第 03 步）。</li>
+<li>TR-8S 没有声音？在 TR-8S 页面打开 <b>SPEAKERS</b>。</li>
 <li>输入电平表完全不动？检查麦克风访问权限（第 01 步）。</li>
 <li>检查音频接口、调音台和音箱的音量。</li>
 <li>拔下再插上 USB 设备后，请等几秒钟：H&nbsp;707 会尝试自动重新打开它。如果声音没有恢复，请退出并重新启动 H&nbsp;707。</li>
@@ -198,6 +200,7 @@
 <article class="lesson" id="help"><div class="lesson-text">
 <div class="card-number">08 / 帮助</div>
 <h3>遇到问题？</h3>
+<p>H&nbsp;707 的全部功能，逐页说明： <a href="../manual/H707_Manual_ZH.pdf" class="inline-link">使用手册（PDF）</a></p>
 <p>H&nbsp;707 会在这里写入日志文件：<code>~/Library/Logs/H 707/h707.log</code><br>
 在“访达”中：<b>前往 › 前往文件夹…</b>，粘贴这个路径。通过<a href="../support.html" class="inline-link">支持</a>页面联系我们时，
 请附上这个文件：它能帮我们快速找到原因。</p>

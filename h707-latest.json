@@ -1,8 +1,8 @@
 {
-  "version": "1.1.5",
-  "date": "2026-12-22",
+  "version": "1.1.6",
+  "date": "2026-12-25",
   "url_en": "https://haerviuengine.com/h707-version.html",
   "url_fr": "https://haerviuengine.com/fr/h707-version.html",
-  "notes_en": "Save the sounds and drum kits of your MC-707 as your own presets and send them back to any track, and turn a long MIDI file into a chain of 8-bar MC-707 clips.",
-  "notes_fr": "Gardez les sons et les kits de batterie de votre MC-707 comme vos propres presets et renvoyez-les sur n'importe quelle piste, et transformez un long fichier MIDI en une suite de clips MC-707 de 8 mesures."
+  "notes_en": "Corrected sound for clips written to the MC-707 (import your MIDI file again), the TR-8S heard straight away and recorded on the bar, a complete toolbar, a reworked mixer and a user manual in 11 languages.",
+  "notes_fr": "Son corrigé des clips écrits dans la MC-707 (réimportez votre fichier MIDI), TR-8S entendue tout de suite et enregistrée en mesure, barre d'outils complète, mixeur revu et mode d'emploi en 11 langues."
 }

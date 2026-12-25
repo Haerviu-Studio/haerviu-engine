@@ -73,7 +73,7 @@
   <a class="product-name" href="h707.html"><img src="../images/h707/logo-app.png" alt="H 707"></a>
   <div class="product-tabs">
     <a href="h707.html">Översikt</a>
-    <a href="h707-version.html">Version 1.1.5</a>
+    <a href="h707-version.html">Version 1.1.6</a>
     <a href="h707-features.html">Funktioner</a>
     <a href="h707-compare.html">Jämför</a>
     <a href="h707-start.html" aria-current="page">Kom igång</a>
@@ -152,9 +152,9 @@ Om dess ljudutgångar redan går till din mixer eller dina högtalare med kabel,
 <li><b>Synk.</b> I <b>Studio › Synchronization</b> slår du på MIDI-klockan för MC-707 (och Start / Stop om Play i H&nbsp;707 ska starta maskinen).
 Inställningssidan visar <i>Clock OUT</i> och <i>START / STOP OUT</i>, och <b>TRANSPORT TEST</b> kontrollerar det. Om maskinen inte följer med, kontrollera synkinställningen i dess SYSTEM-meny.</li>
 <li><b>Scener och klipp.</b> <b>Studio › MC-707 scene / clip remote…</b> startar scener och klipp från datorn.
-Dess <i>Control Channel</i> måste stämma med Control Channel på MC-707 (SYSTEM › MIDI; kanal 16 från fabrik).</li>
-<li><b>Inställningar på MC-707 (en gång).</b> <b>SYSTEM › USB › USB Driver: VENDOR</b>, stäng sedan av och slå på MC-707 igen, med Rolands MC-707-drivrutin för Mac installerad: då får du de 8 spåren som separata kanaler (ställ tillbaka på GENERIC för appen på iPhone / iPad).
-<b>SYSTEM › SYNC/TEMPO</b>: synk på <b>AUTO</b> (eller USB), så att maskinen följer klockan och Play i H&nbsp;707. Knappen <b>MC</b> bredvid Play avgör om Play även startar MC-707.</li>
+Dess <i>Control Channel</i> måste stämma med Control Channel på MC-707 (SHIFT + KNOB ASSIGN › MIDI; kanal 16 från fabrik).</li>
+<li><b>Inställningar på MC-707 (en gång).</b> <b>SHIFT + KNOB ASSIGN › CTRL › USB Driver: VENDOR</b>, stäng sedan av och slå på MC-707 igen, med Rolands MC-707-drivrutin för Mac installerad: då får du de 8 spåren som separata kanaler (ställ tillbaka på GENERIC för appen på iPhone / iPad).
+<b>SHIFT + KNOB ASSIGN</b>, fliken MIDI: <b>MIDI Sync</b> på <b>AUTO</b>, <b>Rx Start/Stop</b> och <b>Rx Start/Stop USB</b> på <b>ON</b>, så att maskinen följer klockan och Play i H&nbsp;707. Knappen <b>MC</b> bredvid Play avgör om Play även startar MC-707.</li>
 </ol>
 <div class="guide-gallery"><figure class="shot"><a href="../images/h707/start-choice.jpg"><img src="../images/h707/start-choice.jpg" alt="Vid start: välj MC-707 PROJECT eller EMPTY PROJECT." loading="lazy"></a><figcaption>Vid start: välj MC-707 PROJECT eller EMPTY PROJECT.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-setup.jpg"><img src="../images/h707/mc707-setup.jpg" alt="H 707 › Preferences…: inställningssidan för MC-707 (MIDI, ljud, synk)." loading="lazy"></a><figcaption>H&nbsp;707 › Preferences…: inställningssidan för MC-707 (MIDI, ljud, synk).</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-project.jpg"><img src="../images/h707/mc707-project.jpg" alt="MC-707-projektet: spår T1 till T8 och performance-padsen." loading="lazy"></a><figcaption>MC-707-projektet: spår T1 till T8 och performance-padsen.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-step.jpg"><img src="../images/h707/mc707-step.jpg" alt="STEP / TR-REC: läs, redigera och skicka tillbaka stegen i ett klipp." loading="lazy"></a><figcaption>STEP / TR-REC: läs, redigera och skicka tillbaka stegen i ett klipp.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-presets.jpg"><img src="../images/h707/mc707-presets.jpg" alt="MC-707:s ljudbibliotek: bläddra bland och provlyssna Tones." loading="lazy"></a><figcaption>MC-707:s ljudbibliotek: bläddra bland och provlyssna Tones.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-remote.jpg"><img src="../images/h707/mc707-remote.jpg" alt="Fjärrstyrning av scener / klipp: Control Channel, scener och klipp." loading="lazy"></a><figcaption>Fjärrstyrning av scener / klipp: Control Channel, scener och klipp.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-matrix.jpg"><img src="../images/h707/mc707-matrix.jpg" alt="Performance-matris: de 8 spåren × 16 klipp." loading="lazy"></a><figcaption>Performance-matris: de 8 spåren × 16 klipp.</figcaption></figure><figure class="shot"><a href="../images/h707/mc707-scenes.jpg"><img src="../images/h707/mc707-scenes.jpg" alt="Byggare för virtuella scener: 16 klippmakron." loading="lazy"></a><figcaption>Byggare för virtuella scener: 16 klippmakron.</figcaption></figure></div>
 <p>Bläddra sedan bland Tones, läs och redigera klipp: se <a href="h707-learn.html" class="inline-link">lektionerna</a>.</p>
@@ -165,7 +165,8 @@ Dess <i>Control Channel</i> måste stämma med Control Channel på MC-707 (SYSTE
 <h3>Anslut din Roland TR-8S</h3>
 <p>Sidan <b>TR-8S</b> i H&nbsp;707 (fliken högst upp) spelar TR-8S:s 11 instrument steg för steg, i takt med MC-707, och spelar in dina slag.</p>
 <ol>
-<li><b>Anslut den via USB.</b> Ljudet kommer in i Macen genom den kabeln. Knappen <b>SPEAKERS</b> på sidan spelar den genom dina högtalare tillsammans med resten av H&nbsp;707 vid uppspelning. Om TR-8S även är ansluten med ljudkabel till din mixer, stäng av SPEAKERS (annars dubbelt ljud).</li>
+<li><b>Anslut den via USB.</b> Ljudet kommer in i Macen genom den kabeln. Slå på <b>SPEAKERS</b>: du hör TR-8S på utgången som valts i <i>Output Device</i>, även när allt är stoppat och utan Studio Master.</li>
+<li><b>Ansluten till MC-707 med ljudkabel?</b> Tänd <b>INPUT</b> på MC-707 och höj nivån med <b>VALUE</b>; det måste göras om varje gång MC-707 startas om. Låt då SPEAKERS vara av, annars hörs ljudet dubbelt.</li>
 <li><b>Tempo Sync på AUTO.</b> På TR-8S: <b>UTILITY › SYNC/TEMPO › Tempo Sync: AUTO</b>. På MIDI ignorerar den start och klocka som kommer från Macen via USB, och <b>GRAB ITS PATTERN</b> (hämta dess mönster) tar inte emot något. AUTO accepterar både USB och MIDI-uttaget.</li>
 <li><b>MIDI-kanaler.</b> Som standard spelar H&nbsp;707 instrumenten på kanal 10 och byter kit på kanal 11 (sidan TR-8S › SETTINGS). De måste stämma med TR-8S.</li>
 <li><b>Dina TR-8S-ljud i biblioteket.</b> Varje gång du sparar ett projekt lägger H&nbsp;707 de ljud från det valda kitet som inte redan finns där i <b>Musik › H707 › Samples › TR-8S › BD, SD… › ljudnamn.wav</b>. Den känner igen dem på namnet: aldrig några dubbletter. Knappen <b>→ SAMPLES</b> gör samma sak när du vill.</li>
@@ -180,6 +181,7 @@ Dess <i>Control Channel</i> måste stämma med Control Channel på MC-707 (SYSTE
 <ol>
 <li>Kontrollera <i>Output Device</i> i <b>Studio › Audio system…</b>: är det enheten som dina högtalare eller hörlurar är anslutna till?</li>
 <li>Är ett USB-instrument tyst? Slå på Studio Master (steg 03).</li>
+<li>Är TR-8S tyst? Slå på <b>SPEAKERS</b> på TR-8S-sidan.</li>
 <li>Rör sig ingen ingångsmätare? Kontrollera tillgången till mikrofonen (steg 01).</li>
 <li>Kontrollera volymen på ditt ljudkort, din mixer och dina högtalare.</li>
 <li>När du har kopplat ur och in en USB-enhet, vänta några sekunder: H&nbsp;707 försöker öppna den igen av sig själv. Om ljudet inte kommer tillbaka, avsluta och starta om H&nbsp;707.</li>
@@ -198,6 +200,7 @@ har egen styrning, men de behövs inte. Nästa steg: <a href="h707-learn.html" c
 <article class="lesson" id="help"><div class="lesson-text">
 <div class="card-number">08 / HJÄLP</div>
 <h3>Går något fel?</h3>
+<p>Allt om H&nbsp;707, sida för sida: <a href="../manual/H707_Manual_SV.pdf" class="inline-link">bruksanvisningen (PDF)</a></p>
 <p>H&nbsp;707 skriver en loggfil här: <code>~/Library/Logs/H 707/h707.log</code><br>
 I Finder: <b>Gå › Gå till mapp…</b>, klistra in sökvägen. Bifoga den här filen när du skriver till oss via sidan
 <a href="../support.html" class="inline-link">Support</a>: det hjälper oss att snabbt hitta orsaken.</p>

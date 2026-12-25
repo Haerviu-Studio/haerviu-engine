@@ -73,7 +73,7 @@
   <a class="product-name" href="h707.html"><img src="images/h707/logo-app.png" alt="H 707"></a>
   <div class="product-tabs">
     <a href="h707.html">Overview</a>
-    <a href="h707-version.html">Version 1.1.5</a>
+    <a href="h707-version.html">Version 1.1.6</a>
     <a href="h707-features.html">Features</a>
     <a href="h707-compare.html">Compare</a>
     <a href="h707-start.html" aria-current="page">Getting started</a>
@@ -152,9 +152,9 @@ If its audio outputs already go to your mixer or speakers by cable, leave the St
 <li><b>Sync.</b> In <b>Studio › Synchronization</b>, turn on the MIDI clock for the MC-707 (and Start / Stop if Play in H&nbsp;707 should start the machine).
 The setup page shows <i>Clock OUT</i> and <i>START / STOP OUT</i>, and <b>TRANSPORT TEST</b> checks it. If the machine does not follow, check the sync setting in its SYSTEM menu.</li>
 <li><b>Scenes and clips.</b> <b>Studio › MC-707 scene / clip remote…</b> triggers scenes and clips from the computer.
-Its <i>Control Channel</i> must match the Control Channel of the MC-707 (SYSTEM › MIDI; channel 16 at the factory).</li>
-<li><b>Settings on the MC-707 (once).</b> <b>SYSTEM › USB › USB Driver: VENDOR</b>, then switch the MC-707 off and on again, with Roland's MC-707 driver for Mac installed: this gives the 8 tracks as separate channels (set it back to GENERIC for the iPhone / iPad app).
-<b>SYSTEM › SYNC/TEMPO</b>: sync on <b>AUTO</b> (or USB), so the machine follows H&nbsp;707's clock and Play. The <b>MC</b> button next to Play chooses whether Play also starts the MC-707.</li>
+Its <i>Control Channel</i> must match the Control Channel of the MC-707 (SHIFT + KNOB ASSIGN › MIDI; channel 16 at the factory).</li>
+<li><b>Settings on the MC-707 (once).</b> <b>SHIFT + KNOB ASSIGN › CTRL › USB Driver: VENDOR</b>, then switch the MC-707 off and on again, with Roland's MC-707 driver for Mac installed: this gives the 8 tracks as separate channels (set it back to GENERIC for the iPhone / iPad app).
+<b>SHIFT + KNOB ASSIGN</b>, MIDI tab: <b>MIDI Sync</b> on <b>AUTO</b>, <b>Rx Start/Stop</b> and <b>Rx Start/Stop USB</b> on <b>ON</b>, so the machine follows H&nbsp;707's clock and Play. The <b>MC</b> button next to Play chooses whether Play also starts the MC-707.</li>
 </ol>
 <div class="guide-gallery"><figure class="shot"><a href="images/h707/start-choice.jpg"><img src="images/h707/start-choice.jpg" alt="At startup: choose MC-707 PROJECT or EMPTY PROJECT." loading="lazy"></a><figcaption>At startup: choose MC-707 PROJECT or EMPTY PROJECT.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-setup.jpg"><img src="images/h707/mc707-setup.jpg" alt="H 707 › Preferences…: the MC-707 setup page (MIDI, audio, sync)." loading="lazy"></a><figcaption>H&nbsp;707 › Preferences…: the MC-707 setup page (MIDI, audio, sync).</figcaption></figure><figure class="shot"><a href="images/h707/mc707-project.jpg"><img src="images/h707/mc707-project.jpg" alt="The MC-707 project: tracks T1 to T8 and the performance pads." loading="lazy"></a><figcaption>The MC-707 project: tracks T1 to T8 and the performance pads.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-step.jpg"><img src="images/h707/mc707-step.jpg" alt="STEP / TR-REC: read, edit and send back the steps of a clip." loading="lazy"></a><figcaption>STEP / TR-REC: read, edit and send back the steps of a clip.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-presets.jpg"><img src="images/h707/mc707-presets.jpg" alt="The MC-707 preset library: browse and audition Tones." loading="lazy"></a><figcaption>The MC-707 preset library: browse and audition Tones.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-remote.jpg"><img src="images/h707/mc707-remote.jpg" alt="Scene / clip remote: Control Channel, scenes and clips." loading="lazy"></a><figcaption>Scene / clip remote: Control Channel, scenes and clips.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-matrix.jpg"><img src="images/h707/mc707-matrix.jpg" alt="Performance matrix: the 8 tracks × 16 clips." loading="lazy"></a><figcaption>Performance matrix: the 8 tracks × 16 clips.</figcaption></figure><figure class="shot"><a href="images/h707/mc707-scenes.jpg"><img src="images/h707/mc707-scenes.jpg" alt="Virtual scene builder: 16 macros of clips." loading="lazy"></a><figcaption>Virtual scene builder: 16 macros of clips.</figcaption></figure></div>
 <p>Then browse the Tones, read and edit clips: see the <a href="h707-learn.html" class="inline-link">lessons</a>.</p>
@@ -165,7 +165,8 @@ Its <i>Control Channel</i> must match the Control Channel of the MC-707 (SYSTEM 
 <h3>Connect your Roland TR-8S</h3>
 <p>The <b>TR-8S</b> page of H&nbsp;707 (tab at the top) plays the 11 instruments of the TR-8S step by step, in time with the MC-707, and records your hits.</p>
 <ol>
-<li><b>Connect it by USB.</b> Its sound comes into the Mac through that cable. The <b>SPEAKERS</b> button of the page plays it through your speakers with the rest of H&nbsp;707 during playback. If the TR-8S is also connected by audio cable to your mixer, turn SPEAKERS off (double sound).</li>
+<li><b>Connect it by USB.</b> Its sound comes into the Mac through that cable. Turn on <b>SPEAKERS</b>: you hear the TR-8S on the output chosen in <i>Output Device</i>, even when stopped and without the Studio Master.</li>
+<li><b>Connected to the MC-707 by audio cable?</b> Turn on <b>INPUT</b> on the MC-707 and raise its level with <b>VALUE</b>; do this again each time the MC-707 restarts. Then leave SPEAKERS off, or you hear the sound twice.</li>
 <li><b>Tempo Sync on AUTO.</b> On the TR-8S: <b>UTILITY › SYNC/TEMPO › Tempo Sync: AUTO</b>. On MIDI it ignores the start and clock coming from the Mac over USB, and <b>GRAB ITS PATTERN</b> (grab its pattern) receives nothing. AUTO accepts USB and the MIDI socket.</li>
 <li><b>MIDI channels.</b> By default H&nbsp;707 plays the instruments on channel 10 and changes kits on channel 11 (page TR-8S › SETTINGS). They must match the TR-8S.</li>
 <li><b>Your TR-8S sounds in the library.</b> Each time you save a project, H&nbsp;707 stores the sounds of the chosen kit that are not there yet in <b>Music › H707 › Samples › TR-8S › BD, SD… › sound name.wav</b>. It recognises them by name: never a duplicate. The <b>→ SAMPLES</b> button does the same on demand.</li>
@@ -180,6 +181,7 @@ Its <i>Control Channel</i> must match the Control Channel of the MC-707 (SYSTEM 
 <ol>
 <li>Check <i>Output Device</i> in <b>Studio › Audio system…</b>: is it the device your speakers or headphones are plugged into?</li>
 <li>A USB instrument is silent? Turn on the Studio Master (step 03).</li>
+<li>The TR-8S is silent? Turn on <b>SPEAKERS</b> on the TR-8S page.</li>
 <li>No input meter moves? Check microphone access (step 01).</li>
 <li>Check the volume of your interface, mixer and speakers.</li>
 <li>After unplugging and replugging a USB device, wait a few seconds: H&nbsp;707 tries to reopen it by itself. If the sound does not come back, quit and restart H&nbsp;707.</li>
@@ -198,6 +200,7 @@ get dedicated control, but they are not required. Next steps: the <a href="h707-
 <article class="lesson" id="help"><div class="lesson-text">
 <div class="card-number">08 / HELP</div>
 <h3>Something goes wrong?</h3>
+<p>All of H&nbsp;707, page by page: <a href="manual/H707_Manual_EN.pdf" class="inline-link">the user manual (PDF)</a></p>
 <p>H&nbsp;707 writes a log file here: <code>~/Library/Logs/H 707/h707.log</code><br>
 In the Finder: <b>Go › Go to Folder…</b>, paste the path. Attach this file when you write to us from the
 <a href="support.html" class="inline-link">Support</a> page: it helps us find the cause quickly.</p>
