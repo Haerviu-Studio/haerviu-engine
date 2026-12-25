@@ -135,3 +135,59 @@ document.querySelectorAll(".shot img").forEach((img) => {
     const add = () => document.body.appendChild(bar);
     if (document.body) add(); else document.addEventListener("DOMContentLoaded", add);
 })();
+
+/* H 707 — l'achat commencé reste dans le panier Gumroad : prévenir avant l'essai gratuit (25 déc. 2026) */
+(function () {
+    const KEY = "h707-buy-clicked", DAYS = 30;
+    const T = {
+        en: ["Free trial: check your cart", "You opened the H 707 purchase earlier, so it may still be in your Gumroad cart. On the next page, click “Remove” next to “H 707” and keep only the free trial. The total must be 0.", "Continue to the free trial", "Cancel"],
+        fr: ["Essai gratuit : vérifie ton panier", "Tu as ouvert l'achat de H 707 : il est peut-être encore dans ton panier Gumroad. Sur la page suivante, clique sur « Remove » à côté de « H 707 » et garde seulement l'essai gratuit. Le total doit être à 0.", "Continuer vers l'essai gratuit", "Annuler"],
+        de: ["Kostenlos testen: Warenkorb prüfen", "Du hast den Kauf von H 707 bereits geöffnet, er liegt vielleicht noch in deinem Gumroad-Warenkorb. Klicke auf der nächsten Seite neben „H 707“ auf „Remove“ und behalte nur die kostenlose Testversion. Die Summe muss 0 sein.", "Weiter zur Testversion", "Abbrechen"],
+        es: ["Prueba gratis: revisa tu carrito", "Has abierto antes la compra de H 707 y puede seguir en tu carrito de Gumroad. En la página siguiente, haz clic en «Remove» junto a «H 707» y deja solo la prueba gratis. El total debe ser 0.", "Continuar con la prueba gratis", "Cancelar"],
+        it: ["Prova gratuita: controlla il carrello", "Hai già aperto l'acquisto di H 707: potrebbe essere ancora nel tuo carrello Gumroad. Nella pagina successiva, fai clic su “Remove” accanto a “H 707” e lascia solo la prova gratuita. Il totale deve essere 0.", "Continua con la prova gratuita", "Annulla"],
+        pt: ["Teste grátis: confira seu carrinho", "Você já abriu a compra do H 707 e ela ainda pode estar no seu carrinho do Gumroad. Na próxima página, clique em “Remove” ao lado de “H 707” e deixe só o teste grátis. O total deve ser 0.", "Continuar para o teste grátis", "Cancelar"],
+        nl: ["Gratis proberen: controleer je winkelwagen", "Je hebt de aankoop van H 707 al geopend, dus die staat misschien nog in je Gumroad-winkelwagen. Klik op de volgende pagina op “Remove” naast “H 707” en houd alleen de gratis proefversie over. Het totaal moet 0 zijn.", "Verder naar de proefversie", "Annuleren"],
+        sv: ["Prova gratis: kontrollera varukorgen", "Du har redan öppnat köpet av H 707, så det kan ligga kvar i din Gumroad-varukorg. Klicka på ”Remove” bredvid ”H 707” på nästa sida och behåll bara den kostnadsfria testversionen. Summan ska vara 0.", "Fortsätt till testversionen", "Avbryt"],
+        ja: ["無料体験：カートをご確認ください", "先ほど H 707 の購入画面を開いたため、Gumroad のカートに残っている可能性があります。次のページで「H 707」の横の「Remove」をクリックし、無料体験版だけを残してください。合計が 0 になっていれば大丈夫です。", "無料体験へ進む", "キャンセル"],
+        ko: ["무료 체험: 장바구니를 확인하세요", "앞서 H 707 구매 화면을 열었기 때문에 Gumroad 장바구니에 남아 있을 수 있습니다. 다음 페이지에서 “H 707” 옆의 “Remove”를 클릭하고 무료 체험판만 남겨 두세요. 합계가 0이어야 합니다.", "무료 체험으로 계속", "취소"],
+        zh: ["免费试用：请检查购物车", "你之前打开过 H 707 的购买页面，它可能还在你的 Gumroad 购物车里。请在下一页点击“H 707”旁边的“Remove”，只保留免费试用版。总价应为 0。", "继续免费试用", "取消"]
+    };
+    const read = () => { try { return Number(localStorage.getItem(KEY)) || 0; } catch (e) { return 0; } };
+    const onClick = (event) => {
+        const a = event.target.closest && event.target.closest("a[href]");
+        if (!a || event.button > 1) return;
+        if (/gumroad\.com\/l\/h707(?:[?#]|$)/.test(a.href)) {
+            try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+            return;
+        }
+        if (!/gumroad\.com\/checkout\?.*product=expbs/.test(a.href)) return;
+        if (Date.now() - read() > DAYS * 864e5) return;
+        event.preventDefault();
+        event.stopPropagation();
+        show(a.href);
+    };
+    document.addEventListener("click", onClick, true);
+    document.addEventListener("auxclick", onClick, true);
+
+    function show(url) {
+        if (document.querySelector(".h707-cart")) return;
+        const t = T[(document.documentElement.lang || "en").slice(0, 2).toLowerCase()] || T.en;
+        const d = document.createElement("dialog");
+        d.className = "h707-cart";
+        d.setAttribute("aria-labelledby", "h707-cart-title");
+        d.innerHTML = '<style>.h707-cart{max-width:460px;width:calc(100% - 32px);box-sizing:border-box;margin:auto;padding:28px;border:1px solid var(--line);border-radius:22px;background:#0e1118;color:var(--text);font:inherit}.h707-cart::backdrop{background:rgba(0,0,0,.72)}.h707-cart h2{margin:0 0 12px;font-size:22px;line-height:1.25;letter-spacing:-.01em}.h707-cart p{margin:0 0 22px;font-size:15px;line-height:1.55;color:#b9bdc9}.h707-cart div{display:flex;flex-wrap:wrap;gap:10px}.h707-cart .button{cursor:pointer;font-family:inherit}.h707-cart button.button{background:transparent;color:var(--text)}</style>' +
+            '<h2 id="h707-cart-title"></h2><p></p><div><a class="button neon-button"></a><button type="button" class="button"></button></div>';
+        d.querySelector("h2").textContent = t[0];
+        d.querySelector("p").textContent = t[1];
+        const go = d.querySelector("a"), no = d.querySelector("button");
+        go.textContent = t[2];
+        no.textContent = t[3];
+        go.addEventListener("click", () => { d.close(); location.href = url; });
+        go.href = "#";
+        go.addEventListener("click", (e) => e.preventDefault());
+        no.addEventListener("click", () => d.close());
+        d.addEventListener("close", () => d.remove());
+        document.body.appendChild(d);
+        d.showModal();
+    }
+})();
