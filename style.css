@@ -721,3 +721,7 @@ html{overflow-x:clip}
 .tip .actions,.tips-actions{ margin-top:20px; }
 @media(max-width:800px){ .tip{ grid-template-columns:1fr; gap:24px; } .tip-video{ width:100%; max-width:300px; margin:0 auto; } .tip h3{ font-size:25px; } }
 /* /ASTUCES */
+
+/* 2026-12-25: iPad video (iPhone & iPad page) */
+.ipad-video{ margin:0 auto; width:100%; max-width:480px; }
+.ipad-video video{ display:block; width:100%; height:auto; aspect-ratio:3/4; border-radius:22px; border:1px solid var(--line); background:#05060a; box-shadow:0 30px 80px rgba(0,0,0,.45); }
