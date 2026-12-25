@@ -723,5 +723,8 @@ html{overflow-x:clip}
 /* /ASTUCES */
 
 /* 2026-12-25: iPad video (iPhone & iPad page) */
-.ipad-video{ margin:0 auto; width:100%; max-width:480px; }
+.ipad-video{ position:relative; margin:0 auto; width:100%; max-width:480px; }
 .ipad-video video{ display:block; width:100%; height:auto; aspect-ratio:3/4; border-radius:22px; border:1px solid var(--line); background:#05060a; box-shadow:0 30px 80px rgba(0,0,0,.45); }
+.sound-on{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:inline-flex; align-items:center; gap:10px; padding:15px 24px; border:0; border-radius:999px; background:#fff; color:#0b0b10; font-family:inherit; font-size:16px; font-weight:700; line-height:1; white-space:nowrap; cursor:pointer; box-shadow:0 10px 34px rgba(0,0,0,.55); }
+.sound-on[hidden]{ display:none; }
+.sound-on:focus-visible{ outline:3px solid #22b8ff; outline-offset:3px; }

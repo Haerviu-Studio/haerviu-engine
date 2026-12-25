@@ -107,7 +107,13 @@
 <li><b>Page LIVE et pad XY</b></li>
 </ul>
 </div>
-<figure class="ipad-video"><video autoplay muted loop playsinline controls preload="metadata" poster="../images/h707/ipad-video-en.jpg" aria-label="H 707 sur iPad, vidéo"><source src="../media/h707-ipad-en.mp4" type="video/mp4"></video></figure>
+<figure class="ipad-video"><video autoplay muted loop playsinline controls preload="metadata" poster="../images/h707/ipad-video-en.jpg" aria-label="H 707 sur iPad, vidéo"><source src="../media/h707-ipad-en.mp4" type="video/mp4"></video><button class="sound-on" type="button" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>Activer le son</span></button></figure>
+<script>
+(function(){var f=document.querySelector('.ipad-video'),v=f.querySelector('video'),b=f.querySelector('.sound-on');
+b.hidden=false;
+b.addEventListener('click',function(){v.muted=false;v.volume=1;v.currentTime=0;v.play();b.hidden=true;});
+v.addEventListener('volumechange',function(){b.hidden=!v.muted&&v.volume>0;});})();
+</script>
 </section>
 
 <section class="feature" id="remote">
